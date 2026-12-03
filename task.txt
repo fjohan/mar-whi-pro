@@ -1,0 +1,34 @@
+------ 1. data ------
+
+There is one file here, Donna_Talk1.wav, which is a two channel wav file.
+
+The first channel is speech, a talk
+The second channel is a trace of the jaw movements (measured by the speaker wearing the MARRYS helmet) while speaking.
+
+speech is American English.
+
+The file is about 600 s duration, the target speech starts at 210 s, so only use that
+
+------ 2. whisperx ------
+
+First, I would like to run whisperx on the audio part to get phrases and word-level timestamps. Whisperx is in ~/data/dev/whpipe
+
+there is a script for Swedish that you can run like this (paths relative to ~/data/dev/whpipe)
+
+../bin/python ekot-rixvox-whisperx-split.py --align_model 'KBLab/wav2vec2-large-voxrex-swedish'
+
+this should be easy to adapt for English, maybe you need another align model
+
+------ 3. procumospp prominence prediction ------
+
+Second, I'd like to run the procumospp prominence prediction system on the phrases. Procumospp is on this machine in ~/data/dev/prompred/ProcuMosPP
+
+you should be able to run prediction from there with (paths relative to ~/data/dev/prompred/ProcuMosPP)
+
+../bin/python prompred_infer.py --checkpoint models/prom_model_full_seed142857.pt --wav example_data/seg_006.wav --csv example_data/seg_006.csv --out_csv seg_006_out.csv
+
+------ 4. correlate + visualise ------
+
+Third, analysis. I'd like to start with correlation of the prominence prediction with the jaw trace - per word
+
+Produce a web-based visualisation that lets me compare the jaw trace with the prominence prediction. I should be able to switch between the phrases, and for each phrase view the waveform, word intervals, jaw movements and prominence prediction

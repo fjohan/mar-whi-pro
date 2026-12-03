@@ -1,0 +1,5844 @@
+{
+  "recording_offset_seconds": 210,
+  "asr_model": "large-v3",
+  "alignment_model": "facebook/wav2vec2-base-960h",
+  "segments": [
+    {
+      "start": 1.538,
+      "end": 2.0,
+      "text": " Thank you.",
+      "words": [
+        {
+          "word": "Thank",
+          "start": 1.538,
+          "end": 1.759,
+          "score": 0.216
+        },
+        {
+          "word": "you.",
+          "start": 1.779,
+          "end": 2.0,
+          "score": 0.957
+        }
+      ]
+    },
+    {
+      "start": 6.015,
+      "end": 8.785,
+      "text": "So I'm recording this talk.",
+      "words": [
+        {
+          "word": "So",
+          "start": 6.015,
+          "end": 6.175,
+          "score": 0.935
+        },
+        {
+          "word": "I'm",
+          "start": 6.276,
+          "end": 6.356,
+          "score": 0.516
+        },
+        {
+          "word": "recording",
+          "start": 6.416,
+          "end": 6.998,
+          "score": 0.756
+        },
+        {
+          "word": "this",
+          "start": 7.058,
+          "end": 7.4,
+          "score": 0.898
+        },
+        {
+          "word": "talk.",
+          "start": 8.102,
+          "end": 8.785,
+          "score": 0.878
+        }
+      ]
+    },
+    {
+      "start": 9.287,
+      "end": 9.608,
+      "text": "Let's see.",
+      "words": [
+        {
+          "word": "Let's",
+          "start": 9.287,
+          "end": 9.427,
+          "score": 0.276
+        },
+        {
+          "word": "see.",
+          "start": 9.508,
+          "end": 9.608,
+          "score": 0.839
+        }
+      ]
+    },
+    {
+      "start": 10.13,
+      "end": 12.338,
+      "text": "Now I don't know how it, why isn't it moving forward?",
+      "words": [
+        {
+          "word": "Now",
+          "start": 10.13,
+          "end": 10.29,
+          "score": 0.719
+        },
+        {
+          "word": "I",
+          "start": 10.351,
+          "end": 10.371,
+          "score": 1.0
+        },
+        {
+          "word": "don't",
+          "start": 10.411,
+          "end": 10.531,
+          "score": 0.911
+        },
+        {
+          "word": "know",
+          "start": 10.572,
+          "end": 10.652,
+          "score": 0.816
+        },
+        {
+          "word": "how",
+          "start": 10.712,
+          "end": 10.832,
+          "score": 0.97
+        },
+        {
+          "word": "it,",
+          "start": 10.913,
+          "end": 11.174,
+          "score": 0.9
+        },
+        {
+          "word": "why",
+          "start": 11.194,
+          "end": 11.314,
+          "score": 0.256
+        },
+        {
+          "word": "isn't",
+          "start": 11.334,
+          "end": 11.535,
+          "score": 0.769
+        },
+        {
+          "word": "it",
+          "start": 11.595,
+          "end": 11.635,
+          "score": 0.978
+        },
+        {
+          "word": "moving",
+          "start": 11.676,
+          "end": 11.856,
+          "score": 0.498
+        },
+        {
+          "word": "forward?",
+          "start": 11.917,
+          "end": 12.338,
+          "score": 0.905
+        }
+      ]
+    },
+    {
+      "start": 25.986,
+      "end": 27.869,
+      "text": " right?",
+      "words": [
+        {
+          "word": "right?",
+          "start": 25.986,
+          "end": 27.869,
+          "score": 0.394
+        }
+      ]
+    },
+    {
+      "start": 27.889,
+      "end": 29.151,
+      "text": "There we go.",
+      "words": [
+        {
+          "word": "There",
+          "start": 27.889,
+          "end": 28.029,
+          "score": 0.796
+        },
+        {
+          "word": "we",
+          "start": 28.049,
+          "end": 28.129,
+          "score": 0.849
+        },
+        {
+          "word": "go.",
+          "start": 28.149,
+          "end": 29.151,
+          "score": 0.928
+        }
+      ]
+    },
+    {
+      "start": 29.171,
+      "end": 37.223,
+      "text": "Okay, so we're going to compare two ways to record jaw movement, Emma, and the Marist helmet, which I'm wearing.",
+      "words": [
+        {
+          "word": "Okay,",
+          "start": 29.171,
+          "end": 29.371,
+          "score": 0.556
+        },
+        {
+          "word": "so",
+          "start": 29.872,
+          "end": 30.072,
+          "score": 0.98
+        },
+        {
+          "word": "we're",
+          "start": 30.573,
+          "end": 30.673,
+          "score": 0.174
+        },
+        {
+          "word": "going",
+          "start": 30.693,
+          "end": 30.813,
+          "score": 0.054
+        },
+        {
+          "word": "to",
+          "start": 30.833,
+          "end": 30.873,
+          "score": 0.483
+        },
+        {
+          "word": "compare",
+          "start": 30.933,
+          "end": 31.274,
+          "score": 0.946
+        },
+        {
+          "word": "two",
+          "start": 31.334,
+          "end": 31.474,
+          "score": 0.875
+        },
+        {
+          "word": "ways",
+          "start": 31.534,
+          "end": 31.795,
+          "score": 0.738
+        },
+        {
+          "word": "to",
+          "start": 31.855,
+          "end": 31.935,
+          "score": 0.756
+        },
+        {
+          "word": "record",
+          "start": 31.975,
+          "end": 32.316,
+          "score": 0.783
+        },
+        {
+          "word": "jaw",
+          "start": 32.376,
+          "end": 32.596,
+          "score": 0.705
+        },
+        {
+          "word": "movement,",
+          "start": 32.656,
+          "end": 32.956,
+          "score": 0.869
+        },
+        {
+          "word": "Emma,",
+          "start": 33.057,
+          "end": 33.297,
+          "score": 0.956
+        },
+        {
+          "word": "and",
+          "start": 34.138,
+          "end": 34.278,
+          "score": 0.873
+        },
+        {
+          "word": "the",
+          "start": 34.319,
+          "end": 35.36,
+          "score": 0.961
+        },
+        {
+          "word": "Marist",
+          "start": 35.38,
+          "end": 35.681,
+          "score": 0.679
+        },
+        {
+          "word": "helmet,",
+          "start": 35.721,
+          "end": 36.021,
+          "score": 0.925
+        },
+        {
+          "word": "which",
+          "start": 36.642,
+          "end": 36.782,
+          "score": 0.918
+        },
+        {
+          "word": "I'm",
+          "start": 36.862,
+          "end": 37.003,
+          "score": 0.149
+        },
+        {
+          "word": "wearing.",
+          "start": 37.023,
+          "end": 37.223,
+          "score": 0.413
+        }
+      ]
+    },
+    {
+      "start": 38.104,
+      "end": 44.594,
+      "text": "And we're going to look at jaw movement for broad focus, such as a cat sat with a rat on a hat, or",
+      "words": [
+        {
+          "word": "And",
+          "start": 38.104,
+          "end": 38.204,
+          "score": 0.789
+        },
+        {
+          "word": "we're",
+          "start": 38.244,
+          "end": 38.365,
+          "score": 0.259
+        },
+        {
+          "word": "going",
+          "start": 38.385,
+          "end": 38.485,
+          "score": 0.381
+        },
+        {
+          "word": "to",
+          "start": 38.505,
+          "end": 38.545,
+          "score": 0.0
+        },
+        {
+          "word": "look",
+          "start": 38.565,
+          "end": 38.645,
+          "score": 0.587
+        },
+        {
+          "word": "at",
+          "start": 38.685,
+          "end": 38.725,
+          "score": 0.99
+        },
+        {
+          "word": "jaw",
+          "start": 38.785,
+          "end": 39.026,
+          "score": 0.752
+        },
+        {
+          "word": "movement",
+          "start": 39.086,
+          "end": 39.466,
+          "score": 0.818
+        },
+        {
+          "word": "for",
+          "start": 39.586,
+          "end": 39.747,
+          "score": 0.883
+        },
+        {
+          "word": "broad",
+          "start": 39.907,
+          "end": 40.167,
+          "score": 0.884
+        },
+        {
+          "word": "focus,",
+          "start": 40.227,
+          "end": 40.628,
+          "score": 0.927
+        },
+        {
+          "word": "such",
+          "start": 40.989,
+          "end": 41.189,
+          "score": 0.866
+        },
+        {
+          "word": "as",
+          "start": 41.269,
+          "end": 41.369,
+          "score": 0.994
+        },
+        {
+          "word": "a",
+          "start": 41.549,
+          "end": 41.569,
+          "score": 0.812
+        },
+        {
+          "word": "cat",
+          "start": 41.63,
+          "end": 41.87,
+          "score": 0.972
+        },
+        {
+          "word": "sat",
+          "start": 41.91,
+          "end": 42.11,
+          "score": 0.962
+        },
+        {
+          "word": "with",
+          "start": 42.15,
+          "end": 42.251,
+          "score": 0.914
+        },
+        {
+          "word": "a",
+          "start": 42.331,
+          "end": 42.391,
+          "score": 0.763
+        },
+        {
+          "word": "rat",
+          "start": 42.451,
+          "end": 42.631,
+          "score": 0.941
+        },
+        {
+          "word": "on",
+          "start": 42.711,
+          "end": 42.771,
+          "score": 0.991
+        },
+        {
+          "word": "a",
+          "start": 42.831,
+          "end": 42.851,
+          "score": 0.908
+        },
+        {
+          "word": "hat,",
+          "start": 42.911,
+          "end": 43.132,
+          "score": 0.986
+        },
+        {
+          "word": "or",
+          "start": 44.394,
+          "end": 44.594,
+          "score": 0.358
+        }
+      ]
+    },
+    {
+      "start": 44.962,
+      "end": 49.852,
+      "text": " narrow focus where we can focus cat or sat or rat or hat.",
+      "words": [
+        {
+          "word": "narrow",
+          "start": 44.962,
+          "end": 45.323,
+          "score": 0.843
+        },
+        {
+          "word": "focus",
+          "start": 45.363,
+          "end": 45.723,
+          "score": 0.908
+        },
+        {
+          "word": "where",
+          "start": 45.924,
+          "end": 46.104,
+          "score": 0.881
+        },
+        {
+          "word": "we",
+          "start": 46.164,
+          "end": 46.285,
+          "score": 0.712
+        },
+        {
+          "word": "can",
+          "start": 46.305,
+          "end": 46.485,
+          "score": 0.941
+        },
+        {
+          "word": "focus",
+          "start": 46.545,
+          "end": 46.926,
+          "score": 0.927
+        },
+        {
+          "word": "cat",
+          "start": 46.986,
+          "end": 47.287,
+          "score": 0.826
+        },
+        {
+          "word": "or",
+          "start": 47.727,
+          "end": 47.788,
+          "score": 0.75
+        },
+        {
+          "word": "sat",
+          "start": 47.868,
+          "end": 48.188,
+          "score": 0.914
+        },
+        {
+          "word": "or",
+          "start": 48.589,
+          "end": 48.669,
+          "score": 0.57
+        },
+        {
+          "word": "rat",
+          "start": 48.689,
+          "end": 48.99,
+          "score": 0.755
+        },
+        {
+          "word": "or",
+          "start": 49.451,
+          "end": 49.511,
+          "score": 0.741
+        },
+        {
+          "word": "hat.",
+          "start": 49.551,
+          "end": 49.852,
+          "score": 0.893
+        }
+      ]
+    },
+    {
+      "start": 51.795,
+      "end": 61.394,
+      "text": "And the hypotheses are that the different types of prominence focus in spoken English are implemented by different amounts of jaw lowering.",
+      "words": [
+        {
+          "word": "And",
+          "start": 51.795,
+          "end": 51.936,
+          "score": 0.792
+        },
+        {
+          "word": "the",
+          "start": 51.976,
+          "end": 52.076,
+          "score": 0.435
+        },
+        {
+          "word": "hypotheses",
+          "start": 52.136,
+          "end": 53.679,
+          "score": 0.904
+        },
+        {
+          "word": "are",
+          "start": 53.919,
+          "end": 54.0,
+          "score": 0.946
+        },
+        {
+          "word": "that",
+          "start": 54.08,
+          "end": 54.2,
+          "score": 0.952
+        },
+        {
+          "word": "the",
+          "start": 54.26,
+          "end": 54.38,
+          "score": 0.8
+        },
+        {
+          "word": "different",
+          "start": 54.44,
+          "end": 54.721,
+          "score": 0.94
+        },
+        {
+          "word": "types",
+          "start": 54.761,
+          "end": 55.002,
+          "score": 0.907
+        },
+        {
+          "word": "of",
+          "start": 55.082,
+          "end": 55.142,
+          "score": 0.97
+        },
+        {
+          "word": "prominence",
+          "start": 55.202,
+          "end": 55.703,
+          "score": 0.821
+        },
+        {
+          "word": "focus",
+          "start": 55.783,
+          "end": 56.204,
+          "score": 0.879
+        },
+        {
+          "word": "in",
+          "start": 56.224,
+          "end": 56.324,
+          "score": 0.867
+        },
+        {
+          "word": "spoken",
+          "start": 56.344,
+          "end": 56.745,
+          "score": 0.78
+        },
+        {
+          "word": "English",
+          "start": 56.825,
+          "end": 57.166,
+          "score": 0.893
+        },
+        {
+          "word": "are",
+          "start": 57.827,
+          "end": 57.907,
+          "score": 0.823
+        },
+        {
+          "word": "implemented",
+          "start": 57.987,
+          "end": 58.548,
+          "score": 0.912
+        },
+        {
+          "word": "by",
+          "start": 58.609,
+          "end": 58.689,
+          "score": 0.996
+        },
+        {
+          "word": "different",
+          "start": 58.729,
+          "end": 59.13,
+          "score": 0.844
+        },
+        {
+          "word": "amounts",
+          "start": 59.47,
+          "end": 59.931,
+          "score": 0.836
+        },
+        {
+          "word": "of",
+          "start": 60.091,
+          "end": 60.152,
+          "score": 0.997
+        },
+        {
+          "word": "jaw",
+          "start": 60.252,
+          "end": 60.552,
+          "score": 0.991
+        },
+        {
+          "word": "lowering.",
+          "start": 60.753,
+          "end": 61.394,
+          "score": 0.795
+        }
+      ]
+    },
+    {
+      "start": 61.826,
+      "end": 70.983,
+      "text": " And first hypothesis is that syllables or words receiving focus, either narrow or broad, will show the largest amount of jaw lowering in the utterance.",
+      "words": [
+        {
+          "word": "And",
+          "start": 61.826,
+          "end": 62.127,
+          "score": 0.791
+        },
+        {
+          "word": "first",
+          "start": 62.167,
+          "end": 62.527,
+          "score": 0.852
+        },
+        {
+          "word": "hypothesis",
+          "start": 62.587,
+          "end": 63.269,
+          "score": 0.847
+        },
+        {
+          "word": "is",
+          "start": 63.349,
+          "end": 63.409,
+          "score": 0.848
+        },
+        {
+          "word": "that",
+          "start": 63.449,
+          "end": 63.569,
+          "score": 0.978
+        },
+        {
+          "word": "syllables",
+          "start": 63.629,
+          "end": 64.13,
+          "score": 0.855
+        },
+        {
+          "word": "or",
+          "start": 64.491,
+          "end": 64.551,
+          "score": 0.624
+        },
+        {
+          "word": "words",
+          "start": 64.671,
+          "end": 65.032,
+          "score": 0.824
+        },
+        {
+          "word": "receiving",
+          "start": 65.553,
+          "end": 66.074,
+          "score": 0.834
+        },
+        {
+          "word": "focus,",
+          "start": 66.154,
+          "end": 66.615,
+          "score": 0.88
+        },
+        {
+          "word": "either",
+          "start": 66.715,
+          "end": 66.935,
+          "score": 0.775
+        },
+        {
+          "word": "narrow",
+          "start": 66.955,
+          "end": 67.316,
+          "score": 0.934
+        },
+        {
+          "word": "or",
+          "start": 67.436,
+          "end": 67.516,
+          "score": 0.681
+        },
+        {
+          "word": "broad,",
+          "start": 67.576,
+          "end": 67.877,
+          "score": 0.853
+        },
+        {
+          "word": "will",
+          "start": 68.318,
+          "end": 68.438,
+          "score": 0.968
+        },
+        {
+          "word": "show",
+          "start": 68.478,
+          "end": 68.598,
+          "score": 0.872
+        },
+        {
+          "word": "the",
+          "start": 68.658,
+          "end": 68.739,
+          "score": 0.947
+        },
+        {
+          "word": "largest",
+          "start": 68.779,
+          "end": 69.139,
+          "score": 0.83
+        },
+        {
+          "word": "amount",
+          "start": 69.219,
+          "end": 69.46,
+          "score": 0.797
+        },
+        {
+          "word": "of",
+          "start": 69.5,
+          "end": 69.54,
+          "score": 1.0
+        },
+        {
+          "word": "jaw",
+          "start": 69.6,
+          "end": 69.801,
+          "score": 0.948
+        },
+        {
+          "word": "lowering",
+          "start": 69.861,
+          "end": 70.181,
+          "score": 0.728
+        },
+        {
+          "word": "in",
+          "start": 70.382,
+          "end": 70.462,
+          "score": 0.971
+        },
+        {
+          "word": "the",
+          "start": 70.502,
+          "end": 70.562,
+          "score": 0.988
+        },
+        {
+          "word": "utterance.",
+          "start": 70.622,
+          "end": 70.983,
+          "score": 0.794
+        }
+      ]
+    },
+    {
+      "start": 71.464,
+      "end": 79.378,
+      "text": "And the second hypothesis is that syllables with narrow focus will have more jaw lowering than those produced with broad focus.",
+      "words": [
+        {
+          "word": "And",
+          "start": 71.464,
+          "end": 71.544,
+          "score": 0.558
+        },
+        {
+          "word": "the",
+          "start": 71.564,
+          "end": 71.624,
+          "score": 0.89
+        },
+        {
+          "word": "second",
+          "start": 71.684,
+          "end": 71.944,
+          "score": 0.912
+        },
+        {
+          "word": "hypothesis",
+          "start": 71.985,
+          "end": 72.726,
+          "score": 0.879
+        },
+        {
+          "word": "is",
+          "start": 72.806,
+          "end": 72.886,
+          "score": 0.792
+        },
+        {
+          "word": "that",
+          "start": 72.926,
+          "end": 73.046,
+          "score": 0.954
+        },
+        {
+          "word": "syllables",
+          "start": 73.107,
+          "end": 73.547,
+          "score": 0.826
+        },
+        {
+          "word": "with",
+          "start": 73.628,
+          "end": 73.788,
+          "score": 0.87
+        },
+        {
+          "word": "narrow",
+          "start": 73.888,
+          "end": 74.229,
+          "score": 0.926
+        },
+        {
+          "word": "focus",
+          "start": 74.289,
+          "end": 74.669,
+          "score": 0.834
+        },
+        {
+          "word": "will",
+          "start": 74.73,
+          "end": 74.87,
+          "score": 0.998
+        },
+        {
+          "word": "have",
+          "start": 74.91,
+          "end": 75.01,
+          "score": 0.873
+        },
+        {
+          "word": "more",
+          "start": 75.05,
+          "end": 75.23,
+          "score": 0.682
+        },
+        {
+          "word": "jaw",
+          "start": 75.291,
+          "end": 75.531,
+          "score": 0.772
+        },
+        {
+          "word": "lowering",
+          "start": 75.571,
+          "end": 75.932,
+          "score": 0.662
+        },
+        {
+          "word": "than",
+          "start": 76.353,
+          "end": 76.473,
+          "score": 0.911
+        },
+        {
+          "word": "those",
+          "start": 76.513,
+          "end": 76.713,
+          "score": 0.865
+        },
+        {
+          "word": "produced",
+          "start": 76.793,
+          "end": 77.154,
+          "score": 0.943
+        },
+        {
+          "word": "with",
+          "start": 77.194,
+          "end": 77.314,
+          "score": 0.991
+        },
+        {
+          "word": "broad",
+          "start": 77.374,
+          "end": 77.655,
+          "score": 0.923
+        },
+        {
+          "word": "focus.",
+          "start": 77.715,
+          "end": 79.378,
+          "score": 0.945
+        }
+      ]
+    },
+    {
+      "start": 79.618,
+      "end": 88.146,
+      "text": " We also hypothesize that the AMA and the MARIS recordings yield comparable measurements of jaw movement.",
+      "words": [
+        {
+          "word": "We",
+          "start": 79.618,
+          "end": 79.758,
+          "score": 0.872
+        },
+        {
+          "word": "also",
+          "start": 79.839,
+          "end": 80.14,
+          "score": 0.964
+        },
+        {
+          "word": "hypothesize",
+          "start": 80.24,
+          "end": 80.982,
+          "score": 0.92
+        },
+        {
+          "word": "that",
+          "start": 81.043,
+          "end": 81.143,
+          "score": 0.862
+        },
+        {
+          "word": "the",
+          "start": 81.183,
+          "end": 81.283,
+          "score": 0.826
+        },
+        {
+          "word": "AMA",
+          "start": 81.424,
+          "end": 81.625,
+          "score": 0.934
+        },
+        {
+          "word": "and",
+          "start": 81.725,
+          "end": 81.805,
+          "score": 0.801
+        },
+        {
+          "word": "the",
+          "start": 81.845,
+          "end": 81.906,
+          "score": 0.981
+        },
+        {
+          "word": "MARIS",
+          "start": 81.966,
+          "end": 82.367,
+          "score": 0.839
+        },
+        {
+          "word": "recordings",
+          "start": 83.21,
+          "end": 83.772,
+          "score": 0.906
+        },
+        {
+          "word": "yield",
+          "start": 83.852,
+          "end": 84.133,
+          "score": 0.677
+        },
+        {
+          "word": "comparable",
+          "start": 84.173,
+          "end": 84.614,
+          "score": 0.869
+        },
+        {
+          "word": "measurements",
+          "start": 84.695,
+          "end": 85.277,
+          "score": 0.846
+        },
+        {
+          "word": "of",
+          "start": 85.477,
+          "end": 85.537,
+          "score": 0.976
+        },
+        {
+          "word": "jaw",
+          "start": 85.598,
+          "end": 85.859,
+          "score": 0.8
+        },
+        {
+          "word": "movement.",
+          "start": 86.681,
+          "end": 88.146,
+          "score": 0.936
+        }
+      ]
+    },
+    {
+      "start": 88.29,
+      "end": 99.768,
+      "text": " Emma, many of you know this, electromagnetic articulography involves electromagnetic recording of sensors which are glued onto the tongue or lips or the lower incisors for the jaw.",
+      "words": [
+        {
+          "word": "Emma,",
+          "start": 88.29,
+          "end": 88.631,
+          "score": 0.878
+        },
+        {
+          "word": "many",
+          "start": 88.751,
+          "end": 88.951,
+          "score": 0.925
+        },
+        {
+          "word": "of",
+          "start": 88.991,
+          "end": 89.031,
+          "score": 0.995
+        },
+        {
+          "word": "you",
+          "start": 89.071,
+          "end": 89.191,
+          "score": 0.996
+        },
+        {
+          "word": "know",
+          "start": 89.231,
+          "end": 89.432,
+          "score": 0.881
+        },
+        {
+          "word": "this,",
+          "start": 89.472,
+          "end": 89.652,
+          "score": 0.869
+        },
+        {
+          "word": "electromagnetic",
+          "start": 89.752,
+          "end": 90.634,
+          "score": 0.933
+        },
+        {
+          "word": "articulography",
+          "start": 90.694,
+          "end": 91.675,
+          "score": 0.926
+        },
+        {
+          "word": "involves",
+          "start": 91.735,
+          "end": 92.096,
+          "score": 0.813
+        },
+        {
+          "word": "electromagnetic",
+          "start": 92.176,
+          "end": 93.198,
+          "score": 0.835
+        },
+        {
+          "word": "recording",
+          "start": 93.238,
+          "end": 93.879,
+          "score": 0.882
+        },
+        {
+          "word": "of",
+          "start": 94.199,
+          "end": 94.299,
+          "score": 0.957
+        },
+        {
+          "word": "sensors",
+          "start": 94.86,
+          "end": 95.401,
+          "score": 0.949
+        },
+        {
+          "word": "which",
+          "start": 95.481,
+          "end": 95.621,
+          "score": 0.941
+        },
+        {
+          "word": "are",
+          "start": 95.681,
+          "end": 95.761,
+          "score": 0.963
+        },
+        {
+          "word": "glued",
+          "start": 95.862,
+          "end": 96.302,
+          "score": 0.854
+        },
+        {
+          "word": "onto",
+          "start": 96.402,
+          "end": 96.583,
+          "score": 0.968
+        },
+        {
+          "word": "the",
+          "start": 96.623,
+          "end": 96.683,
+          "score": 0.863
+        },
+        {
+          "word": "tongue",
+          "start": 96.763,
+          "end": 97.144,
+          "score": 0.683
+        },
+        {
+          "word": "or",
+          "start": 97.224,
+          "end": 97.284,
+          "score": 0.864
+        },
+        {
+          "word": "lips",
+          "start": 97.324,
+          "end": 97.684,
+          "score": 0.743
+        },
+        {
+          "word": "or",
+          "start": 97.865,
+          "end": 97.965,
+          "score": 0.66
+        },
+        {
+          "word": "the",
+          "start": 98.005,
+          "end": 98.125,
+          "score": 0.749
+        },
+        {
+          "word": "lower",
+          "start": 98.165,
+          "end": 98.426,
+          "score": 0.852
+        },
+        {
+          "word": "incisors",
+          "start": 98.466,
+          "end": 99.067,
+          "score": 0.915
+        },
+        {
+          "word": "for",
+          "start": 99.187,
+          "end": 99.327,
+          "score": 0.868
+        },
+        {
+          "word": "the",
+          "start": 99.367,
+          "end": 99.427,
+          "score": 0.959
+        },
+        {
+          "word": "jaw.",
+          "start": 99.487,
+          "end": 99.768,
+          "score": 0.978
+        }
+      ]
+    },
+    {
+      "start": 100.849,
+      "end": 104.515,
+      "text": "And it's a problem to collect a large number of speakers.",
+      "words": [
+        {
+          "word": "And",
+          "start": 100.849,
+          "end": 100.969,
+          "score": 0.841
+        },
+        {
+          "word": "it's",
+          "start": 100.989,
+          "end": 101.35,
+          "score": 0.814
+        },
+        {
+          "word": "a",
+          "start": 101.37,
+          "end": 101.39,
+          "score": 1.0
+        },
+        {
+          "word": "problem",
+          "start": 101.57,
+          "end": 102.051,
+          "score": 0.906
+        },
+        {
+          "word": "to",
+          "start": 102.111,
+          "end": 102.211,
+          "score": 0.826
+        },
+        {
+          "word": "collect",
+          "start": 102.271,
+          "end": 102.672,
+          "score": 0.952
+        },
+        {
+          "word": "a",
+          "start": 102.792,
+          "end": 102.812,
+          "score": 0.502
+        },
+        {
+          "word": "large",
+          "start": 102.872,
+          "end": 103.193,
+          "score": 0.941
+        },
+        {
+          "word": "number",
+          "start": 103.293,
+          "end": 103.573,
+          "score": 0.962
+        },
+        {
+          "word": "of",
+          "start": 103.774,
+          "end": 103.854,
+          "score": 0.972
+        },
+        {
+          "word": "speakers.",
+          "start": 103.994,
+          "end": 104.515,
+          "score": 0.933
+        }
+      ]
+    },
+    {
+      "start": 104.655,
+      "end": 106.578,
+      "text": "So, I mean, it's expensive.",
+      "words": [
+        {
+          "word": "So,",
+          "start": 104.655,
+          "end": 104.996,
+          "score": 0.984
+        },
+        {
+          "word": "I",
+          "start": 105.156,
+          "end": 105.196,
+          "score": 0.947
+        },
+        {
+          "word": "mean,",
+          "start": 105.236,
+          "end": 105.376,
+          "score": 0.783
+        },
+        {
+          "word": "it's",
+          "start": 105.416,
+          "end": 105.536,
+          "score": 0.585
+        },
+        {
+          "word": "expensive.",
+          "start": 105.617,
+          "end": 106.578,
+          "score": 0.918
+        }
+      ]
+    },
+    {
+      "start": 106.85,
+      "end": 108.653,
+      "text": " And you can't carry it around.",
+      "words": [
+        {
+          "word": "And",
+          "start": 106.85,
+          "end": 107.171,
+          "score": 0.906
+        },
+        {
+          "word": "you",
+          "start": 107.291,
+          "end": 107.391,
+          "score": 0.981
+        },
+        {
+          "word": "can't",
+          "start": 107.451,
+          "end": 107.671,
+          "score": 0.567
+        },
+        {
+          "word": "carry",
+          "start": 107.731,
+          "end": 107.972,
+          "score": 0.977
+        },
+        {
+          "word": "it",
+          "start": 108.012,
+          "end": 108.052,
+          "score": 0.992
+        },
+        {
+          "word": "around.",
+          "start": 108.112,
+          "end": 108.653,
+          "score": 0.881
+        }
+      ]
+    },
+    {
+      "start": 108.673,
+      "end": 110.176,
+      "text": "You can't wear it while you're walking.",
+      "words": [
+        {
+          "word": "You",
+          "start": 108.673,
+          "end": 108.753,
+          "score": 0.957
+        },
+        {
+          "word": "can't",
+          "start": 108.793,
+          "end": 108.994,
+          "score": 0.842
+        },
+        {
+          "word": "wear",
+          "start": 109.034,
+          "end": 109.234,
+          "score": 0.783
+        },
+        {
+          "word": "it",
+          "start": 109.274,
+          "end": 109.334,
+          "score": 0.744
+        },
+        {
+          "word": "while",
+          "start": 109.374,
+          "end": 109.494,
+          "score": 0.556
+        },
+        {
+          "word": "you're",
+          "start": 109.535,
+          "end": 109.695,
+          "score": 0.869
+        },
+        {
+          "word": "walking.",
+          "start": 109.715,
+          "end": 110.176,
+          "score": 0.739
+        }
+      ]
+    },
+    {
+      "start": 111.538,
+      "end": 114.323,
+      "text": "And recording time is a little bit long.",
+      "words": [
+        {
+          "word": "And",
+          "start": 111.538,
+          "end": 111.718,
+          "score": 0.856
+        },
+        {
+          "word": "recording",
+          "start": 112.48,
+          "end": 112.88,
+          "score": 0.912
+        },
+        {
+          "word": "time",
+          "start": 112.92,
+          "end": 113.261,
+          "score": 0.784
+        },
+        {
+          "word": "is",
+          "start": 113.281,
+          "end": 113.481,
+          "score": 0.505
+        },
+        {
+          "word": "a",
+          "start": 113.521,
+          "end": 113.541,
+          "score": 0.116
+        },
+        {
+          "word": "little",
+          "start": 113.581,
+          "end": 113.742,
+          "score": 0.896
+        },
+        {
+          "word": "bit",
+          "start": 113.782,
+          "end": 113.902,
+          "score": 0.831
+        },
+        {
+          "word": "long.",
+          "start": 113.982,
+          "end": 114.323,
+          "score": 0.949
+        }
+      ]
+    },
+    {
+      "start": 114.383,
+      "end": 120.333,
+      "text": "In 15 minutes, we can get some good recordings from one speaker.",
+      "words": [
+        {
+          "word": "In",
+          "start": 114.383,
+          "end": 115.184,
+          "score": 0.819
+        },
+        {
+          "word": "15",
+          "start": 115.224,
+          "end": 115.344,
+          "score": 0.95
+        },
+        {
+          "word": "minutes,",
+          "start": 117.468,
+          "end": 117.749,
+          "score": 0.885
+        },
+        {
+          "word": "we",
+          "start": 117.809,
+          "end": 117.909,
+          "score": 0.964
+        },
+        {
+          "word": "can",
+          "start": 117.949,
+          "end": 118.089,
+          "score": 0.979
+        },
+        {
+          "word": "get",
+          "start": 118.43,
+          "end": 118.57,
+          "score": 0.97
+        },
+        {
+          "word": "some",
+          "start": 118.63,
+          "end": 118.75,
+          "score": 0.867
+        },
+        {
+          "word": "good",
+          "start": 118.79,
+          "end": 118.931,
+          "score": 0.829
+        },
+        {
+          "word": "recordings",
+          "start": 118.991,
+          "end": 119.411,
+          "score": 0.823
+        },
+        {
+          "word": "from",
+          "start": 119.471,
+          "end": 119.592,
+          "score": 0.894
+        },
+        {
+          "word": "one",
+          "start": 119.732,
+          "end": 119.852,
+          "score": 0.941
+        },
+        {
+          "word": "speaker.",
+          "start": 119.912,
+          "end": 120.333,
+          "score": 0.939
+        }
+      ]
+    },
+    {
+      "start": 121.835,
+      "end": 125.682,
+      "text": "And the data analysis often requires special equipment.",
+      "words": [
+        {
+          "word": "And",
+          "start": 121.835,
+          "end": 121.976,
+          "score": 0.94
+        },
+        {
+          "word": "the",
+          "start": 122.356,
+          "end": 122.437,
+          "score": 0.9
+        },
+        {
+          "word": "data",
+          "start": 122.497,
+          "end": 122.797,
+          "score": 0.979
+        },
+        {
+          "word": "analysis",
+          "start": 122.937,
+          "end": 123.739,
+          "score": 0.842
+        },
+        {
+          "word": "often",
+          "start": 123.819,
+          "end": 124.039,
+          "score": 0.989
+        },
+        {
+          "word": "requires",
+          "start": 124.099,
+          "end": 124.48,
+          "score": 0.748
+        },
+        {
+          "word": "special",
+          "start": 124.56,
+          "end": 124.961,
+          "score": 0.909
+        },
+        {
+          "word": "equipment.",
+          "start": 125.121,
+          "end": 125.682,
+          "score": 0.838
+        }
+      ]
+    },
+    {
+      "start": 125.89,
+      "end": 136.449,
+      "text": " But with MARIS, we have flexor sensors on both sides of the straps, and a condenser microphone, and then data stored in the SD card.",
+      "words": [
+        {
+          "word": "But",
+          "start": 125.89,
+          "end": 126.03,
+          "score": 0.346
+        },
+        {
+          "word": "with",
+          "start": 126.05,
+          "end": 126.171,
+          "score": 0.967
+        },
+        {
+          "word": "MARIS,",
+          "start": 126.251,
+          "end": 126.671,
+          "score": 0.872
+        },
+        {
+          "word": "we",
+          "start": 128.014,
+          "end": 128.154,
+          "score": 0.998
+        },
+        {
+          "word": "have",
+          "start": 128.214,
+          "end": 128.495,
+          "score": 0.962
+        },
+        {
+          "word": "flexor",
+          "start": 128.515,
+          "end": 129.076,
+          "score": 0.884
+        },
+        {
+          "word": "sensors",
+          "start": 129.116,
+          "end": 129.577,
+          "score": 0.883
+        },
+        {
+          "word": "on",
+          "start": 129.677,
+          "end": 129.737,
+          "score": 0.985
+        },
+        {
+          "word": "both",
+          "start": 129.777,
+          "end": 129.957,
+          "score": 0.856
+        },
+        {
+          "word": "sides",
+          "start": 130.017,
+          "end": 130.258,
+          "score": 0.919
+        },
+        {
+          "word": "of",
+          "start": 130.338,
+          "end": 130.378,
+          "score": 0.996
+        },
+        {
+          "word": "the",
+          "start": 130.418,
+          "end": 130.478,
+          "score": 0.992
+        },
+        {
+          "word": "straps,",
+          "start": 130.538,
+          "end": 131.019,
+          "score": 0.785
+        },
+        {
+          "word": "and",
+          "start": 131.861,
+          "end": 131.961,
+          "score": 0.858
+        },
+        {
+          "word": "a",
+          "start": 131.981,
+          "end": 132.001,
+          "score": 1.0
+        },
+        {
+          "word": "condenser",
+          "start": 132.141,
+          "end": 132.642,
+          "score": 0.932
+        },
+        {
+          "word": "microphone,",
+          "start": 132.702,
+          "end": 133.424,
+          "score": 0.951
+        },
+        {
+          "word": "and",
+          "start": 134.065,
+          "end": 134.165,
+          "score": 0.936
+        },
+        {
+          "word": "then",
+          "start": 134.225,
+          "end": 134.405,
+          "score": 0.855
+        },
+        {
+          "word": "data",
+          "start": 134.445,
+          "end": 134.906,
+          "score": 0.37
+        },
+        {
+          "word": "stored",
+          "start": 134.966,
+          "end": 135.287,
+          "score": 0.857
+        },
+        {
+          "word": "in",
+          "start": 135.347,
+          "end": 135.387,
+          "score": 0.976
+        },
+        {
+          "word": "the",
+          "start": 135.427,
+          "end": 135.487,
+          "score": 0.911
+        },
+        {
+          "word": "SD",
+          "start": 135.688,
+          "end": 135.948,
+          "score": 0.792
+        },
+        {
+          "word": "card.",
+          "start": 136.028,
+          "end": 136.449,
+          "score": 0.955
+        }
+      ]
+    },
+    {
+      "start": 136.95,
+      "end": 138.473,
+      "text": "And this is Pratt-friendly.",
+      "words": [
+        {
+          "word": "And",
+          "start": 136.95,
+          "end": 137.03,
+          "score": 0.966
+        },
+        {
+          "word": "this",
+          "start": 137.09,
+          "end": 137.21,
+          "score": 0.997
+        },
+        {
+          "word": "is",
+          "start": 137.291,
+          "end": 137.351,
+          "score": 0.887
+        },
+        {
+          "word": "Pratt-friendly.",
+          "start": 137.551,
+          "end": 138.473,
+          "score": 0.893
+        }
+      ]
+    },
+    {
+      "start": 138.513,
+      "end": 141.458,
+      "text": "Everything on the SD card can be read by Pratt.",
+      "words": [
+        {
+          "word": "Everything",
+          "start": 138.513,
+          "end": 139.014,
+          "score": 0.869
+        },
+        {
+          "word": "on",
+          "start": 139.094,
+          "end": 139.154,
+          "score": 0.994
+        },
+        {
+          "word": "the",
+          "start": 139.194,
+          "end": 139.254,
+          "score": 0.992
+        },
+        {
+          "word": "SD",
+          "start": 139.575,
+          "end": 139.775,
+          "score": 0.782
+        },
+        {
+          "word": "card",
+          "start": 139.815,
+          "end": 140.035,
+          "score": 0.911
+        },
+        {
+          "word": "can",
+          "start": 140.096,
+          "end": 140.216,
+          "score": 0.999
+        },
+        {
+          "word": "be",
+          "start": 140.236,
+          "end": 140.316,
+          "score": 0.732
+        },
+        {
+          "word": "read",
+          "start": 140.376,
+          "end": 140.576,
+          "score": 0.773
+        },
+        {
+          "word": "by",
+          "start": 140.596,
+          "end": 140.637,
+          "score": 0.499
+        },
+        {
+          "word": "Pratt.",
+          "start": 141.097,
+          "end": 141.458,
+          "score": 0.709
+        }
+      ]
+    },
+    {
+      "start": 142.626,
+      "end": 147.375,
+      "text": " Okay, so a little thing about prominence and jaw lowering.",
+      "words": [
+        {
+          "word": "Okay,",
+          "start": 142.626,
+          "end": 143.047,
+          "score": 0.504
+        },
+        {
+          "word": "so",
+          "start": 143.247,
+          "end": 143.628,
+          "score": 0.955
+        },
+        {
+          "word": "a",
+          "start": 144.229,
+          "end": 144.309,
+          "score": 0.832
+        },
+        {
+          "word": "little",
+          "start": 144.349,
+          "end": 144.59,
+          "score": 0.848
+        },
+        {
+          "word": "thing",
+          "start": 145.111,
+          "end": 145.311,
+          "score": 0.93
+        },
+        {
+          "word": "about",
+          "start": 145.371,
+          "end": 145.591,
+          "score": 0.965
+        },
+        {
+          "word": "prominence",
+          "start": 145.692,
+          "end": 146.193,
+          "score": 0.858
+        },
+        {
+          "word": "and",
+          "start": 146.393,
+          "end": 146.513,
+          "score": 0.701
+        },
+        {
+          "word": "jaw",
+          "start": 146.553,
+          "end": 146.794,
+          "score": 0.812
+        },
+        {
+          "word": "lowering.",
+          "start": 146.854,
+          "end": 147.375,
+          "score": 0.862
+        }
+      ]
+    },
+    {
+      "start": 147.415,
+      "end": 160.178,
+      "text": "For acoustic correlates, what people have been talking about mostly, it's higher intensity, longer duration, wider F0 range, high, low, elevated F1 frequency.",
+      "words": [
+        {
+          "word": "For",
+          "start": 147.415,
+          "end": 148.156,
+          "score": 0.941
+        },
+        {
+          "word": "acoustic",
+          "start": 148.216,
+          "end": 148.617,
+          "score": 0.566
+        },
+        {
+          "word": "correlates,",
+          "start": 148.677,
+          "end": 149.118,
+          "score": 0.666
+        },
+        {
+          "word": "what",
+          "start": 149.158,
+          "end": 149.358,
+          "score": 0.589
+        },
+        {
+          "word": "people",
+          "start": 149.679,
+          "end": 149.939,
+          "score": 0.835
+        },
+        {
+          "word": "have",
+          "start": 149.959,
+          "end": 150.06,
+          "score": 0.682
+        },
+        {
+          "word": "been",
+          "start": 150.08,
+          "end": 150.2,
+          "score": 0.635
+        },
+        {
+          "word": "talking",
+          "start": 150.26,
+          "end": 150.54,
+          "score": 0.918
+        },
+        {
+          "word": "about",
+          "start": 150.581,
+          "end": 150.761,
+          "score": 0.954
+        },
+        {
+          "word": "mostly,",
+          "start": 150.821,
+          "end": 151.322,
+          "score": 0.953
+        },
+        {
+          "word": "it's",
+          "start": 151.342,
+          "end": 151.803,
+          "score": 0.72
+        },
+        {
+          "word": "higher",
+          "start": 152.584,
+          "end": 152.905,
+          "score": 0.884
+        },
+        {
+          "word": "intensity,",
+          "start": 152.985,
+          "end": 153.566,
+          "score": 0.979
+        },
+        {
+          "word": "longer",
+          "start": 153.626,
+          "end": 153.887,
+          "score": 0.845
+        },
+        {
+          "word": "duration,",
+          "start": 153.927,
+          "end": 154.468,
+          "score": 0.932
+        },
+        {
+          "word": "wider",
+          "start": 154.548,
+          "end": 154.868,
+          "score": 0.875
+        },
+        {
+          "word": "F0",
+          "start": 155.009,
+          "end": 155.329,
+          "score": 0.609
+        },
+        {
+          "word": "range,",
+          "start": 155.409,
+          "end": 155.79,
+          "score": 0.924
+        },
+        {
+          "word": "high,",
+          "start": 155.81,
+          "end": 156.191,
+          "score": 0.727
+        },
+        {
+          "word": "low,",
+          "start": 156.371,
+          "end": 156.632,
+          "score": 0.9
+        },
+        {
+          "word": "elevated",
+          "start": 158.174,
+          "end": 158.635,
+          "score": 0.978
+        },
+        {
+          "word": "F1",
+          "start": 158.775,
+          "end": 159.116,
+          "score": 0.812
+        },
+        {
+          "word": "frequency.",
+          "start": 159.196,
+          "end": 160.178,
+          "score": 0.92
+        }
+      ]
+    },
+    {
+      "start": 161.698,
+      "end": 167.528,
+      "text": " But the articulatory correlates of increased prominence include greater movement of the tongue, lips, and jaw.",
+      "words": [
+        {
+          "word": "But",
+          "start": 161.698,
+          "end": 161.858,
+          "score": 0.633
+        },
+        {
+          "word": "the",
+          "start": 161.898,
+          "end": 161.999,
+          "score": 0.769
+        },
+        {
+          "word": "articulatory",
+          "start": 162.059,
+          "end": 162.8,
+          "score": 0.94
+        },
+        {
+          "word": "correlates",
+          "start": 162.86,
+          "end": 163.261,
+          "score": 0.669
+        },
+        {
+          "word": "of",
+          "start": 163.341,
+          "end": 163.401,
+          "score": 0.668
+        },
+        {
+          "word": "increased",
+          "start": 163.461,
+          "end": 163.822,
+          "score": 0.889
+        },
+        {
+          "word": "prominence",
+          "start": 164.202,
+          "end": 164.683,
+          "score": 0.943
+        },
+        {
+          "word": "include",
+          "start": 164.743,
+          "end": 165.104,
+          "score": 0.867
+        },
+        {
+          "word": "greater",
+          "start": 165.184,
+          "end": 165.505,
+          "score": 0.914
+        },
+        {
+          "word": "movement",
+          "start": 165.545,
+          "end": 166.045,
+          "score": 0.885
+        },
+        {
+          "word": "of",
+          "start": 166.065,
+          "end": 166.106,
+          "score": 0.996
+        },
+        {
+          "word": "the",
+          "start": 166.146,
+          "end": 166.226,
+          "score": 0.82
+        },
+        {
+          "word": "tongue,",
+          "start": 166.286,
+          "end": 166.606,
+          "score": 0.683
+        },
+        {
+          "word": "lips,",
+          "start": 166.646,
+          "end": 166.887,
+          "score": 0.775
+        },
+        {
+          "word": "and",
+          "start": 166.987,
+          "end": 167.067,
+          "score": 0.96
+        },
+        {
+          "word": "jaw.",
+          "start": 167.127,
+          "end": 167.528,
+          "score": 0.859
+        }
+      ]
+    },
+    {
+      "start": 167.808,
+      "end": 170.333,
+      "text": "We're going to focus on the jaw and prominence.",
+      "words": [
+        {
+          "word": "We're",
+          "start": 167.808,
+          "end": 167.909,
+          "score": 0.048
+        },
+        {
+          "word": "going",
+          "start": 167.929,
+          "end": 168.069,
+          "score": 0.305
+        },
+        {
+          "word": "to",
+          "start": 168.089,
+          "end": 168.129,
+          "score": 0.027
+        },
+        {
+          "word": "focus",
+          "start": 168.149,
+          "end": 168.49,
+          "score": 0.88
+        },
+        {
+          "word": "on",
+          "start": 168.55,
+          "end": 168.63,
+          "score": 0.954
+        },
+        {
+          "word": "the",
+          "start": 168.65,
+          "end": 168.73,
+          "score": 0.814
+        },
+        {
+          "word": "jaw",
+          "start": 168.81,
+          "end": 169.191,
+          "score": 0.915
+        },
+        {
+          "word": "and",
+          "start": 169.511,
+          "end": 169.612,
+          "score": 0.809
+        },
+        {
+          "word": "prominence.",
+          "start": 169.732,
+          "end": 170.333,
+          "score": 0.918
+        }
+      ]
+    },
+    {
+      "start": 170.894,
+      "end": 180.37,
+      "text": "And we know that emphasized words have more jaw lowering and that also jaw lowering marks phrasal and utterance prominence.",
+      "words": [
+        {
+          "word": "And",
+          "start": 170.894,
+          "end": 170.954,
+          "score": 0.997
+        },
+        {
+          "word": "we",
+          "start": 170.994,
+          "end": 171.074,
+          "score": 0.998
+        },
+        {
+          "word": "know",
+          "start": 171.114,
+          "end": 171.254,
+          "score": 0.585
+        },
+        {
+          "word": "that",
+          "start": 171.314,
+          "end": 171.435,
+          "score": 0.883
+        },
+        {
+          "word": "emphasized",
+          "start": 171.515,
+          "end": 172.036,
+          "score": 0.79
+        },
+        {
+          "word": "words",
+          "start": 172.096,
+          "end": 172.356,
+          "score": 0.837
+        },
+        {
+          "word": "have",
+          "start": 172.416,
+          "end": 172.557,
+          "score": 0.884
+        },
+        {
+          "word": "more",
+          "start": 172.617,
+          "end": 172.877,
+          "score": 0.855
+        },
+        {
+          "word": "jaw",
+          "start": 173.198,
+          "end": 173.458,
+          "score": 0.872
+        },
+        {
+          "word": "lowering",
+          "start": 173.719,
+          "end": 174.159,
+          "score": 0.739
+        },
+        {
+          "word": "and",
+          "start": 175.081,
+          "end": 175.221,
+          "score": 0.794
+        },
+        {
+          "word": "that",
+          "start": 175.261,
+          "end": 175.702,
+          "score": 0.866
+        },
+        {
+          "word": "also",
+          "start": 175.842,
+          "end": 176.103,
+          "score": 0.829
+        },
+        {
+          "word": "jaw",
+          "start": 176.183,
+          "end": 176.403,
+          "score": 0.948
+        },
+        {
+          "word": "lowering",
+          "start": 176.483,
+          "end": 176.944,
+          "score": 0.804
+        },
+        {
+          "word": "marks",
+          "start": 177.185,
+          "end": 177.505,
+          "score": 0.933
+        },
+        {
+          "word": "phrasal",
+          "start": 177.766,
+          "end": 178.286,
+          "score": 0.817
+        },
+        {
+          "word": "and",
+          "start": 178.807,
+          "end": 178.908,
+          "score": 0.862
+        },
+        {
+          "word": "utterance",
+          "start": 179.208,
+          "end": 179.589,
+          "score": 0.751
+        },
+        {
+          "word": "prominence.",
+          "start": 179.689,
+          "end": 180.37,
+          "score": 0.889
+        }
+      ]
+    },
+    {
+      "start": 180.738,
+      "end": 186.951,
+      "text": " And the placement of phrasal or utterance stress varies according to the language's prosody, which we heard about yesterday.",
+      "words": [
+        {
+          "word": "And",
+          "start": 180.738,
+          "end": 180.878,
+          "score": 0.786
+        },
+        {
+          "word": "the",
+          "start": 180.898,
+          "end": 180.958,
+          "score": 0.847
+        },
+        {
+          "word": "placement",
+          "start": 181.019,
+          "end": 181.48,
+          "score": 0.803
+        },
+        {
+          "word": "of",
+          "start": 181.54,
+          "end": 181.6,
+          "score": 0.83
+        },
+        {
+          "word": "phrasal",
+          "start": 181.64,
+          "end": 182.061,
+          "score": 0.779
+        },
+        {
+          "word": "or",
+          "start": 182.121,
+          "end": 182.161,
+          "score": 0.5
+        },
+        {
+          "word": "utterance",
+          "start": 182.602,
+          "end": 182.882,
+          "score": 0.796
+        },
+        {
+          "word": "stress",
+          "start": 182.902,
+          "end": 183.303,
+          "score": 0.816
+        },
+        {
+          "word": "varies",
+          "start": 183.383,
+          "end": 183.744,
+          "score": 0.795
+        },
+        {
+          "word": "according",
+          "start": 183.804,
+          "end": 184.125,
+          "score": 0.857
+        },
+        {
+          "word": "to",
+          "start": 184.205,
+          "end": 184.345,
+          "score": 0.944
+        },
+        {
+          "word": "the",
+          "start": 184.386,
+          "end": 184.486,
+          "score": 0.696
+        },
+        {
+          "word": "language's",
+          "start": 184.546,
+          "end": 184.987,
+          "score": 0.836
+        },
+        {
+          "word": "prosody,",
+          "start": 185.107,
+          "end": 185.648,
+          "score": 0.927
+        },
+        {
+          "word": "which",
+          "start": 185.708,
+          "end": 185.849,
+          "score": 0.89
+        },
+        {
+          "word": "we",
+          "start": 185.909,
+          "end": 186.029,
+          "score": 0.976
+        },
+        {
+          "word": "heard",
+          "start": 186.049,
+          "end": 186.189,
+          "score": 0.883
+        },
+        {
+          "word": "about",
+          "start": 186.249,
+          "end": 186.41,
+          "score": 0.91
+        },
+        {
+          "word": "yesterday.",
+          "start": 186.45,
+          "end": 186.951,
+          "score": 0.878
+        }
+      ]
+    },
+    {
+      "start": 187.712,
+      "end": 191.22,
+      "text": "So I have done experiments with French, Japanese, and Mandarin.",
+      "words": [
+        {
+          "word": "So",
+          "start": 187.712,
+          "end": 187.873,
+          "score": 0.991
+        },
+        {
+          "word": "I",
+          "start": 188.093,
+          "end": 188.153,
+          "score": 0.997
+        },
+        {
+          "word": "have",
+          "start": 188.193,
+          "end": 188.354,
+          "score": 0.972
+        },
+        {
+          "word": "done",
+          "start": 188.394,
+          "end": 188.594,
+          "score": 0.958
+        },
+        {
+          "word": "experiments",
+          "start": 188.634,
+          "end": 189.416,
+          "score": 0.776
+        },
+        {
+          "word": "with",
+          "start": 189.456,
+          "end": 189.576,
+          "score": 0.708
+        },
+        {
+          "word": "French,",
+          "start": 189.677,
+          "end": 190.037,
+          "score": 0.761
+        },
+        {
+          "word": "Japanese,",
+          "start": 190.057,
+          "end": 190.558,
+          "score": 0.834
+        },
+        {
+          "word": "and",
+          "start": 190.619,
+          "end": 190.699,
+          "score": 0.87
+        },
+        {
+          "word": "Mandarin.",
+          "start": 190.739,
+          "end": 191.22,
+          "score": 0.878
+        }
+      ]
+    },
+    {
+      "start": 191.821,
+      "end": 200.018,
+      "text": "These are languages characterized by edge strengthening, and you see lower jaw lowering at the end of the full syllable of the phrase's final word,",
+      "words": [
+        {
+          "word": "These",
+          "start": 191.821,
+          "end": 191.981,
+          "score": 0.787
+        },
+        {
+          "word": "are",
+          "start": 192.062,
+          "end": 192.162,
+          "score": 0.576
+        },
+        {
+          "word": "languages",
+          "start": 192.202,
+          "end": 192.683,
+          "score": 0.867
+        },
+        {
+          "word": "characterized",
+          "start": 192.783,
+          "end": 193.444,
+          "score": 0.876
+        },
+        {
+          "word": "by",
+          "start": 193.525,
+          "end": 193.645,
+          "score": 0.986
+        },
+        {
+          "word": "edge",
+          "start": 193.665,
+          "end": 193.986,
+          "score": 0.905
+        },
+        {
+          "word": "strengthening,",
+          "start": 194.026,
+          "end": 194.667,
+          "score": 0.87
+        },
+        {
+          "word": "and",
+          "start": 194.687,
+          "end": 195.268,
+          "score": 0.895
+        },
+        {
+          "word": "you",
+          "start": 195.288,
+          "end": 195.429,
+          "score": 0.666
+        },
+        {
+          "word": "see",
+          "start": 195.509,
+          "end": 195.649,
+          "score": 0.867
+        },
+        {
+          "word": "lower",
+          "start": 195.689,
+          "end": 196.07,
+          "score": 0.895
+        },
+        {
+          "word": "jaw",
+          "start": 196.11,
+          "end": 196.431,
+          "score": 0.679
+        },
+        {
+          "word": "lowering",
+          "start": 196.511,
+          "end": 196.932,
+          "score": 0.816
+        },
+        {
+          "word": "at",
+          "start": 197.112,
+          "end": 197.172,
+          "score": 0.714
+        },
+        {
+          "word": "the",
+          "start": 197.212,
+          "end": 197.312,
+          "score": 0.692
+        },
+        {
+          "word": "end",
+          "start": 197.393,
+          "end": 197.493,
+          "score": 0.971
+        },
+        {
+          "word": "of",
+          "start": 197.553,
+          "end": 197.593,
+          "score": 0.998
+        },
+        {
+          "word": "the",
+          "start": 197.613,
+          "end": 197.713,
+          "score": 0.762
+        },
+        {
+          "word": "full",
+          "start": 197.813,
+          "end": 198.034,
+          "score": 0.929
+        },
+        {
+          "word": "syllable",
+          "start": 198.074,
+          "end": 198.495,
+          "score": 0.401
+        },
+        {
+          "word": "of",
+          "start": 198.515,
+          "end": 198.555,
+          "score": 0.303
+        },
+        {
+          "word": "the",
+          "start": 198.595,
+          "end": 198.675,
+          "score": 0.546
+        },
+        {
+          "word": "phrase's",
+          "start": 198.715,
+          "end": 199.156,
+          "score": 0.738
+        },
+        {
+          "word": "final",
+          "start": 199.256,
+          "end": 199.557,
+          "score": 0.914
+        },
+        {
+          "word": "word,",
+          "start": 199.617,
+          "end": 200.018,
+          "score": 0.904
+        }
+      ]
+    },
+    {
+      "start": 200.29,
+      "end": 206.462,
+      "text": " and the greatest jaw lowering at the end of the utterance and sometimes at the beginning of the utterance.",
+      "words": [
+        {
+          "word": "and",
+          "start": 200.29,
+          "end": 200.41,
+          "score": 0.81
+        },
+        {
+          "word": "the",
+          "start": 200.45,
+          "end": 200.51,
+          "score": 0.996
+        },
+        {
+          "word": "greatest",
+          "start": 200.551,
+          "end": 200.871,
+          "score": 0.861
+        },
+        {
+          "word": "jaw",
+          "start": 200.951,
+          "end": 201.132,
+          "score": 0.982
+        },
+        {
+          "word": "lowering",
+          "start": 201.192,
+          "end": 201.512,
+          "score": 0.828
+        },
+        {
+          "word": "at",
+          "start": 201.573,
+          "end": 201.633,
+          "score": 0.91
+        },
+        {
+          "word": "the",
+          "start": 201.653,
+          "end": 201.733,
+          "score": 0.833
+        },
+        {
+          "word": "end",
+          "start": 201.813,
+          "end": 201.993,
+          "score": 0.589
+        },
+        {
+          "word": "of",
+          "start": 202.013,
+          "end": 202.054,
+          "score": 0.947
+        },
+        {
+          "word": "the",
+          "start": 202.094,
+          "end": 202.174,
+          "score": 0.824
+        },
+        {
+          "word": "utterance",
+          "start": 202.294,
+          "end": 202.655,
+          "score": 0.931
+        },
+        {
+          "word": "and",
+          "start": 203.116,
+          "end": 203.196,
+          "score": 0.79
+        },
+        {
+          "word": "sometimes",
+          "start": 203.256,
+          "end": 203.657,
+          "score": 0.896
+        },
+        {
+          "word": "at",
+          "start": 203.717,
+          "end": 203.777,
+          "score": 0.752
+        },
+        {
+          "word": "the",
+          "start": 203.797,
+          "end": 203.877,
+          "score": 0.832
+        },
+        {
+          "word": "beginning",
+          "start": 203.937,
+          "end": 204.338,
+          "score": 0.805
+        },
+        {
+          "word": "of",
+          "start": 204.398,
+          "end": 204.458,
+          "score": 0.992
+        },
+        {
+          "word": "the",
+          "start": 204.518,
+          "end": 204.639,
+          "score": 0.94
+        },
+        {
+          "word": "utterance.",
+          "start": 205.26,
+          "end": 206.462,
+          "score": 0.838
+        }
+      ]
+    },
+    {
+      "start": 206.482,
+      "end": 220.21,
+      "text": "English phrasal utterance prominence, each utterance has a nuclear stress which has the maximum prominence and sometimes this is at the end of the word, the final word, but not always.",
+      "words": [
+        {
+          "word": "English",
+          "start": 206.482,
+          "end": 206.803,
+          "score": 0.839
+        },
+        {
+          "word": "phrasal",
+          "start": 206.903,
+          "end": 207.324,
+          "score": 0.87
+        },
+        {
+          "word": "utterance",
+          "start": 207.424,
+          "end": 207.785,
+          "score": 0.878
+        },
+        {
+          "word": "prominence,",
+          "start": 207.845,
+          "end": 208.366,
+          "score": 0.873
+        },
+        {
+          "word": "each",
+          "start": 208.727,
+          "end": 208.847,
+          "score": 0.97
+        },
+        {
+          "word": "utterance",
+          "start": 208.947,
+          "end": 209.308,
+          "score": 0.949
+        },
+        {
+          "word": "has",
+          "start": 209.348,
+          "end": 209.509,
+          "score": 0.978
+        },
+        {
+          "word": "a",
+          "start": 209.529,
+          "end": 209.549,
+          "score": 1.0
+        },
+        {
+          "word": "nuclear",
+          "start": 210.33,
+          "end": 210.771,
+          "score": 0.813
+        },
+        {
+          "word": "stress",
+          "start": 210.791,
+          "end": 211.232,
+          "score": 0.855
+        },
+        {
+          "word": "which",
+          "start": 211.953,
+          "end": 212.094,
+          "score": 0.982
+        },
+        {
+          "word": "has",
+          "start": 212.134,
+          "end": 212.274,
+          "score": 0.72
+        },
+        {
+          "word": "the",
+          "start": 212.294,
+          "end": 212.414,
+          "score": 0.327
+        },
+        {
+          "word": "maximum",
+          "start": 212.474,
+          "end": 212.915,
+          "score": 0.901
+        },
+        {
+          "word": "prominence",
+          "start": 212.955,
+          "end": 213.477,
+          "score": 0.927
+        },
+        {
+          "word": "and",
+          "start": 214.278,
+          "end": 214.378,
+          "score": 0.832
+        },
+        {
+          "word": "sometimes",
+          "start": 214.418,
+          "end": 215.14,
+          "score": 0.863
+        },
+        {
+          "word": "this",
+          "start": 215.18,
+          "end": 216.322,
+          "score": 0.976
+        },
+        {
+          "word": "is",
+          "start": 216.402,
+          "end": 216.483,
+          "score": 0.786
+        },
+        {
+          "word": "at",
+          "start": 216.583,
+          "end": 216.643,
+          "score": 0.69
+        },
+        {
+          "word": "the",
+          "start": 216.683,
+          "end": 216.783,
+          "score": 0.684
+        },
+        {
+          "word": "end",
+          "start": 216.863,
+          "end": 216.964,
+          "score": 0.936
+        },
+        {
+          "word": "of",
+          "start": 217.024,
+          "end": 217.064,
+          "score": 0.994
+        },
+        {
+          "word": "the",
+          "start": 217.124,
+          "end": 217.224,
+          "score": 0.962
+        },
+        {
+          "word": "word,",
+          "start": 217.284,
+          "end": 217.565,
+          "score": 0.944
+        },
+        {
+          "word": "the",
+          "start": 217.705,
+          "end": 217.785,
+          "score": 0.699
+        },
+        {
+          "word": "final",
+          "start": 217.845,
+          "end": 218.166,
+          "score": 0.914
+        },
+        {
+          "word": "word,",
+          "start": 218.807,
+          "end": 219.028,
+          "score": 0.912
+        },
+        {
+          "word": "but",
+          "start": 219.188,
+          "end": 219.328,
+          "score": 0.803
+        },
+        {
+          "word": "not",
+          "start": 219.549,
+          "end": 219.689,
+          "score": 0.985
+        },
+        {
+          "word": "always.",
+          "start": 219.749,
+          "end": 220.21,
+          "score": 0.903
+        }
+      ]
+    },
+    {
+      "start": 220.802,
+      "end": 225.431,
+      "text": " And the broad focus, the entire sentence or predicate conveys new information.",
+      "words": [
+        {
+          "word": "And",
+          "start": 220.802,
+          "end": 220.962,
+          "score": 0.753
+        },
+        {
+          "word": "the",
+          "start": 221.002,
+          "end": 221.062,
+          "score": 0.996
+        },
+        {
+          "word": "broad",
+          "start": 221.123,
+          "end": 221.383,
+          "score": 0.907
+        },
+        {
+          "word": "focus,",
+          "start": 221.463,
+          "end": 221.884,
+          "score": 0.917
+        },
+        {
+          "word": "the",
+          "start": 222.205,
+          "end": 222.305,
+          "score": 0.826
+        },
+        {
+          "word": "entire",
+          "start": 222.345,
+          "end": 222.686,
+          "score": 0.847
+        },
+        {
+          "word": "sentence",
+          "start": 222.746,
+          "end": 223.086,
+          "score": 0.892
+        },
+        {
+          "word": "or",
+          "start": 223.307,
+          "end": 223.427,
+          "score": 0.619
+        },
+        {
+          "word": "predicate",
+          "start": 223.547,
+          "end": 224.028,
+          "score": 0.865
+        },
+        {
+          "word": "conveys",
+          "start": 224.128,
+          "end": 224.529,
+          "score": 0.947
+        },
+        {
+          "word": "new",
+          "start": 224.609,
+          "end": 224.709,
+          "score": 0.885
+        },
+        {
+          "word": "information.",
+          "start": 224.769,
+          "end": 225.431,
+          "score": 0.972
+        }
+      ]
+    },
+    {
+      "start": 225.531,
+      "end": 231.462,
+      "text": "New narrow focus is a particular segment of the sentence is emphasized as new information.",
+      "words": [
+        {
+          "word": "New",
+          "start": 225.531,
+          "end": 225.731,
+          "score": 0.98
+        },
+        {
+          "word": "narrow",
+          "start": 225.771,
+          "end": 227.114,
+          "score": 0.818
+        },
+        {
+          "word": "focus",
+          "start": 227.174,
+          "end": 227.655,
+          "score": 0.89
+        },
+        {
+          "word": "is",
+          "start": 227.735,
+          "end": 227.815,
+          "score": 0.978
+        },
+        {
+          "word": "a",
+          "start": 227.895,
+          "end": 227.915,
+          "score": 0.994
+        },
+        {
+          "word": "particular",
+          "start": 227.975,
+          "end": 228.436,
+          "score": 0.952
+        },
+        {
+          "word": "segment",
+          "start": 228.496,
+          "end": 228.897,
+          "score": 0.929
+        },
+        {
+          "word": "of",
+          "start": 228.937,
+          "end": 228.997,
+          "score": 0.965
+        },
+        {
+          "word": "the",
+          "start": 229.037,
+          "end": 229.098,
+          "score": 0.655
+        },
+        {
+          "word": "sentence",
+          "start": 229.178,
+          "end": 229.558,
+          "score": 0.908
+        },
+        {
+          "word": "is",
+          "start": 229.578,
+          "end": 229.639,
+          "score": 0.83
+        },
+        {
+          "word": "emphasized",
+          "start": 229.759,
+          "end": 230.38,
+          "score": 0.955
+        },
+        {
+          "word": "as",
+          "start": 230.48,
+          "end": 230.56,
+          "score": 0.743
+        },
+        {
+          "word": "new",
+          "start": 230.66,
+          "end": 230.781,
+          "score": 0.985
+        },
+        {
+          "word": "information.",
+          "start": 230.861,
+          "end": 231.462,
+          "score": 0.949
+        }
+      ]
+    },
+    {
+      "start": 232.223,
+      "end": 235.79,
+      "text": "So our experiment, we had five speakers of American English.",
+      "words": [
+        {
+          "word": "So",
+          "start": 232.223,
+          "end": 232.404,
+          "score": 0.952
+        },
+        {
+          "word": "our",
+          "start": 232.424,
+          "end": 232.845,
+          "score": 0.822
+        },
+        {
+          "word": "experiment,",
+          "start": 232.945,
+          "end": 233.566,
+          "score": 0.866
+        },
+        {
+          "word": "we",
+          "start": 233.726,
+          "end": 233.826,
+          "score": 0.99
+        },
+        {
+          "word": "had",
+          "start": 233.867,
+          "end": 233.967,
+          "score": 0.958
+        },
+        {
+          "word": "five",
+          "start": 234.047,
+          "end": 234.327,
+          "score": 0.807
+        },
+        {
+          "word": "speakers",
+          "start": 234.387,
+          "end": 234.768,
+          "score": 0.887
+        },
+        {
+          "word": "of",
+          "start": 234.848,
+          "end": 234.888,
+          "score": 0.99
+        },
+        {
+          "word": "American",
+          "start": 234.928,
+          "end": 235.389,
+          "score": 0.848
+        },
+        {
+          "word": "English.",
+          "start": 235.49,
+          "end": 235.79,
+          "score": 0.827
+        }
+      ]
+    },
+    {
+      "start": 235.95,
+      "end": 237.393,
+      "text": "They replied to two questions.",
+      "words": [
+        {
+          "word": "They",
+          "start": 235.95,
+          "end": 236.051,
+          "score": 0.974
+        },
+        {
+          "word": "replied",
+          "start": 236.091,
+          "end": 236.431,
+          "score": 0.921
+        },
+        {
+          "word": "to",
+          "start": 236.471,
+          "end": 236.531,
+          "score": 0.709
+        },
+        {
+          "word": "two",
+          "start": 236.672,
+          "end": 236.832,
+          "score": 0.997
+        },
+        {
+          "word": "questions.",
+          "start": 236.892,
+          "end": 237.393,
+          "score": 0.903
+        }
+      ]
+    },
+    {
+      "start": 238.195,
+      "end": 240.018,
+      "text": "Did a cat sit with a rat on a hat?",
+      "words": [
+        {
+          "word": "Did",
+          "start": 238.195,
+          "end": 238.315,
+          "score": 0.905
+        },
+        {
+          "word": "a",
+          "start": 238.395,
+          "end": 238.415,
+          "score": 0.999
+        },
+        {
+          "word": "cat",
+          "start": 238.455,
+          "end": 238.716,
+          "score": 0.918
+        },
+        {
+          "word": "sit",
+          "start": 238.756,
+          "end": 238.896,
+          "score": 0.912
+        },
+        {
+          "word": "with",
+          "start": 238.936,
+          "end": 239.036,
+          "score": 0.908
+        },
+        {
+          "word": "a",
+          "start": 239.076,
+          "end": 239.096,
+          "score": 0.918
+        },
+        {
+          "word": "rat",
+          "start": 239.156,
+          "end": 239.377,
+          "score": 0.929
+        },
+        {
+          "word": "on",
+          "start": 239.417,
+          "end": 239.477,
+          "score": 0.997
+        },
+        {
+          "word": "a",
+          "start": 239.537,
+          "end": 239.557,
+          "score": 0.995
+        },
+        {
+          "word": "hat?",
+          "start": 239.617,
+          "end": 240.018,
+          "score": 0.895
+        }
+      ]
+    },
+    {
+      "start": 240.642,
+      "end": 246.936,
+      "text": " And the questions were displayed on a PowerPoint display along with a cute little picture by the third author.",
+      "words": [
+        {
+          "word": "And",
+          "start": 240.642,
+          "end": 240.762,
+          "score": 0.794
+        },
+        {
+          "word": "the",
+          "start": 240.782,
+          "end": 240.842,
+          "score": 0.995
+        },
+        {
+          "word": "questions",
+          "start": 240.903,
+          "end": 241.303,
+          "score": 0.834
+        },
+        {
+          "word": "were",
+          "start": 241.364,
+          "end": 241.504,
+          "score": 0.898
+        },
+        {
+          "word": "displayed",
+          "start": 241.544,
+          "end": 242.125,
+          "score": 0.904
+        },
+        {
+          "word": "on",
+          "start": 242.165,
+          "end": 242.546,
+          "score": 0.942
+        },
+        {
+          "word": "a",
+          "start": 242.586,
+          "end": 242.626,
+          "score": 0.454
+        },
+        {
+          "word": "PowerPoint",
+          "start": 242.707,
+          "end": 243.168,
+          "score": 0.91
+        },
+        {
+          "word": "display",
+          "start": 243.208,
+          "end": 243.629,
+          "score": 0.879
+        },
+        {
+          "word": "along",
+          "start": 243.749,
+          "end": 244.03,
+          "score": 0.825
+        },
+        {
+          "word": "with",
+          "start": 244.07,
+          "end": 244.27,
+          "score": 0.904
+        },
+        {
+          "word": "a",
+          "start": 244.431,
+          "end": 244.491,
+          "score": 0.996
+        },
+        {
+          "word": "cute",
+          "start": 244.851,
+          "end": 245.052,
+          "score": 0.5
+        },
+        {
+          "word": "little",
+          "start": 245.072,
+          "end": 245.192,
+          "score": 0.284
+        },
+        {
+          "word": "picture",
+          "start": 245.252,
+          "end": 245.653,
+          "score": 0.902
+        },
+        {
+          "word": "by",
+          "start": 245.693,
+          "end": 245.994,
+          "score": 0.85
+        },
+        {
+          "word": "the",
+          "start": 246.034,
+          "end": 246.194,
+          "score": 0.818
+        },
+        {
+          "word": "third",
+          "start": 246.395,
+          "end": 246.595,
+          "score": 0.889
+        },
+        {
+          "word": "author.",
+          "start": 246.655,
+          "end": 246.936,
+          "score": 0.787
+        }
+      ]
+    },
+    {
+      "start": 247.778,
+      "end": 258.482,
+      "text": "And so questions were read to elicit five focus types, broad focus, yes, a cat sat with a rat on a hat, or narrow focus on each of the four content words such as",
+      "words": [
+        {
+          "word": "And",
+          "start": 247.778,
+          "end": 247.918,
+          "score": 0.932
+        },
+        {
+          "word": "so",
+          "start": 248.139,
+          "end": 248.359,
+          "score": 0.999
+        },
+        {
+          "word": "questions",
+          "start": 248.56,
+          "end": 248.981,
+          "score": 0.828
+        },
+        {
+          "word": "were",
+          "start": 249.041,
+          "end": 249.201,
+          "score": 0.82
+        },
+        {
+          "word": "read",
+          "start": 249.241,
+          "end": 249.442,
+          "score": 0.632
+        },
+        {
+          "word": "to",
+          "start": 249.502,
+          "end": 249.582,
+          "score": 0.98
+        },
+        {
+          "word": "elicit",
+          "start": 249.622,
+          "end": 249.963,
+          "score": 0.807
+        },
+        {
+          "word": "five",
+          "start": 250.043,
+          "end": 250.324,
+          "score": 0.873
+        },
+        {
+          "word": "focus",
+          "start": 250.384,
+          "end": 250.725,
+          "score": 0.909
+        },
+        {
+          "word": "types,",
+          "start": 250.785,
+          "end": 251.105,
+          "score": 0.889
+        },
+        {
+          "word": "broad",
+          "start": 251.226,
+          "end": 251.486,
+          "score": 0.95
+        },
+        {
+          "word": "focus,",
+          "start": 251.567,
+          "end": 251.927,
+          "score": 0.902
+        },
+        {
+          "word": "yes,",
+          "start": 252.428,
+          "end": 252.709,
+          "score": 0.907
+        },
+        {
+          "word": "a",
+          "start": 252.869,
+          "end": 252.91,
+          "score": 0.984
+        },
+        {
+          "word": "cat",
+          "start": 252.97,
+          "end": 253.25,
+          "score": 0.946
+        },
+        {
+          "word": "sat",
+          "start": 253.351,
+          "end": 253.571,
+          "score": 0.964
+        },
+        {
+          "word": "with",
+          "start": 253.611,
+          "end": 253.731,
+          "score": 0.747
+        },
+        {
+          "word": "a",
+          "start": 253.792,
+          "end": 253.812,
+          "score": 1.0
+        },
+        {
+          "word": "rat",
+          "start": 253.872,
+          "end": 254.052,
+          "score": 0.934
+        },
+        {
+          "word": "on",
+          "start": 254.132,
+          "end": 254.172,
+          "score": 0.991
+        },
+        {
+          "word": "a",
+          "start": 254.212,
+          "end": 254.253,
+          "score": 0.5
+        },
+        {
+          "word": "hat,",
+          "start": 254.293,
+          "end": 254.513,
+          "score": 0.967
+        },
+        {
+          "word": "or",
+          "start": 255.295,
+          "end": 255.375,
+          "score": 0.49
+        },
+        {
+          "word": "narrow",
+          "start": 255.455,
+          "end": 255.736,
+          "score": 0.944
+        },
+        {
+          "word": "focus",
+          "start": 255.776,
+          "end": 256.097,
+          "score": 0.779
+        },
+        {
+          "word": "on",
+          "start": 256.177,
+          "end": 256.237,
+          "score": 0.731
+        },
+        {
+          "word": "each",
+          "start": 256.357,
+          "end": 256.498,
+          "score": 0.875
+        },
+        {
+          "word": "of",
+          "start": 256.578,
+          "end": 256.618,
+          "score": 0.864
+        },
+        {
+          "word": "the",
+          "start": 256.678,
+          "end": 256.738,
+          "score": 0.996
+        },
+        {
+          "word": "four",
+          "start": 256.798,
+          "end": 256.979,
+          "score": 0.722
+        },
+        {
+          "word": "content",
+          "start": 257.039,
+          "end": 257.48,
+          "score": 0.918
+        },
+        {
+          "word": "words",
+          "start": 257.54,
+          "end": 257.801,
+          "score": 0.813
+        },
+        {
+          "word": "such",
+          "start": 257.861,
+          "end": 258.081,
+          "score": 0.87
+        },
+        {
+          "word": "as",
+          "start": 258.201,
+          "end": 258.482,
+          "score": 0.871
+        }
+      ]
+    },
+    {
+      "start": 258.85,
+      "end": 260.975,
+      "text": " Did a dog sit with a rat on a hat?",
+      "words": [
+        {
+          "word": "Did",
+          "start": 258.85,
+          "end": 259.05,
+          "score": 0.72
+        },
+        {
+          "word": "a",
+          "start": 259.111,
+          "end": 259.151,
+          "score": 0.935
+        },
+        {
+          "word": "dog",
+          "start": 259.351,
+          "end": 259.712,
+          "score": 0.957
+        },
+        {
+          "word": "sit",
+          "start": 259.792,
+          "end": 259.952,
+          "score": 0.985
+        },
+        {
+          "word": "with",
+          "start": 259.992,
+          "end": 260.093,
+          "score": 0.919
+        },
+        {
+          "word": "a",
+          "start": 260.153,
+          "end": 260.173,
+          "score": 0.999
+        },
+        {
+          "word": "rat",
+          "start": 260.233,
+          "end": 260.413,
+          "score": 0.883
+        },
+        {
+          "word": "on",
+          "start": 260.474,
+          "end": 260.534,
+          "score": 0.984
+        },
+        {
+          "word": "a",
+          "start": 260.594,
+          "end": 260.614,
+          "score": 0.999
+        },
+        {
+          "word": "hat?",
+          "start": 260.694,
+          "end": 260.975,
+          "score": 0.868
+        }
+      ]
+    },
+    {
+      "start": 261.055,
+      "end": 263.28,
+      "text": "No, a cat sat with a rat on a hat.",
+      "words": [
+        {
+          "word": "No,",
+          "start": 261.055,
+          "end": 261.295,
+          "score": 0.941
+        },
+        {
+          "word": "a",
+          "start": 261.516,
+          "end": 261.536,
+          "score": 0.999
+        },
+        {
+          "word": "cat",
+          "start": 261.616,
+          "end": 261.917,
+          "score": 0.888
+        },
+        {
+          "word": "sat",
+          "start": 262.017,
+          "end": 262.257,
+          "score": 0.982
+        },
+        {
+          "word": "with",
+          "start": 262.318,
+          "end": 262.438,
+          "score": 0.798
+        },
+        {
+          "word": "a",
+          "start": 262.478,
+          "end": 262.498,
+          "score": 0.971
+        },
+        {
+          "word": "rat",
+          "start": 262.558,
+          "end": 262.759,
+          "score": 0.776
+        },
+        {
+          "word": "on",
+          "start": 262.819,
+          "end": 262.879,
+          "score": 0.97
+        },
+        {
+          "word": "a",
+          "start": 262.939,
+          "end": 262.959,
+          "score": 0.973
+        },
+        {
+          "word": "hat.",
+          "start": 263.019,
+          "end": 263.28,
+          "score": 0.946
+        }
+      ]
+    },
+    {
+      "start": 264.101,
+      "end": 267.288,
+      "text": "Or did a cat lay with a rat on a hat?",
+      "words": [
+        {
+          "word": "Or",
+          "start": 264.101,
+          "end": 264.222,
+          "score": 0.823
+        },
+        {
+          "word": "did",
+          "start": 264.542,
+          "end": 264.763,
+          "score": 0.971
+        },
+        {
+          "word": "a",
+          "start": 264.903,
+          "end": 264.943,
+          "score": 0.912
+        },
+        {
+          "word": "cat",
+          "start": 265.164,
+          "end": 265.485,
+          "score": 0.871
+        },
+        {
+          "word": "lay",
+          "start": 265.705,
+          "end": 265.986,
+          "score": 0.933
+        },
+        {
+          "word": "with",
+          "start": 266.026,
+          "end": 266.166,
+          "score": 0.927
+        },
+        {
+          "word": "a",
+          "start": 266.206,
+          "end": 266.246,
+          "score": 0.499
+        },
+        {
+          "word": "rat",
+          "start": 266.647,
+          "end": 266.787,
+          "score": 0.426
+        },
+        {
+          "word": "on",
+          "start": 266.888,
+          "end": 266.928,
+          "score": 0.246
+        },
+        {
+          "word": "a",
+          "start": 266.968,
+          "end": 266.988,
+          "score": 0.999
+        },
+        {
+          "word": "hat?",
+          "start": 267.048,
+          "end": 267.288,
+          "score": 0.954
+        }
+      ]
+    },
+    {
+      "start": 267.629,
+      "end": 269.814,
+      "text": "No, a cat sat with a rat on a hat.",
+      "words": [
+        {
+          "word": "No,",
+          "start": 267.629,
+          "end": 267.709,
+          "score": 0.996
+        },
+        {
+          "word": "a",
+          "start": 267.769,
+          "end": 267.79,
+          "score": 0.999
+        },
+        {
+          "word": "cat",
+          "start": 267.83,
+          "end": 268.531,
+          "score": 0.799
+        },
+        {
+          "word": "sat",
+          "start": 268.611,
+          "end": 268.872,
+          "score": 0.994
+        },
+        {
+          "word": "with",
+          "start": 268.932,
+          "end": 269.032,
+          "score": 0.949
+        },
+        {
+          "word": "a",
+          "start": 269.092,
+          "end": 269.112,
+          "score": 0.999
+        },
+        {
+          "word": "rat",
+          "start": 269.173,
+          "end": 269.353,
+          "score": 0.849
+        },
+        {
+          "word": "on",
+          "start": 269.413,
+          "end": 269.473,
+          "score": 0.998
+        },
+        {
+          "word": "a",
+          "start": 269.533,
+          "end": 269.553,
+          "score": 0.998
+        },
+        {
+          "word": "hat.",
+          "start": 269.593,
+          "end": 269.814,
+          "score": 0.908
+        }
+      ]
+    },
+    {
+      "start": 269.954,
+      "end": 272.36,
+      "text": "Or rat or hat was emphasized.",
+      "words": [
+        {
+          "word": "Or",
+          "start": 269.954,
+          "end": 270.034,
+          "score": 0.718
+        },
+        {
+          "word": "rat",
+          "start": 270.075,
+          "end": 270.776,
+          "score": 0.943
+        },
+        {
+          "word": "or",
+          "start": 270.936,
+          "end": 271.017,
+          "score": 0.853
+        },
+        {
+          "word": "hat",
+          "start": 271.297,
+          "end": 271.558,
+          "score": 0.87
+        },
+        {
+          "word": "was",
+          "start": 271.618,
+          "end": 271.738,
+          "score": 0.819
+        },
+        {
+          "word": "emphasized.",
+          "start": 271.818,
+          "end": 272.36,
+          "score": 0.858
+        }
+      ]
+    },
+    {
+      "start": 273.061,
+      "end": 275.667,
+      "text": "And the second sentence was the fat cat sat with Matt.",
+      "words": [
+        {
+          "word": "And",
+          "start": 273.061,
+          "end": 273.121,
+          "score": 0.721
+        },
+        {
+          "word": "the",
+          "start": 273.161,
+          "end": 273.221,
+          "score": 0.997
+        },
+        {
+          "word": "second",
+          "start": 273.262,
+          "end": 273.562,
+          "score": 0.875
+        },
+        {
+          "word": "sentence",
+          "start": 273.622,
+          "end": 273.983,
+          "score": 0.836
+        },
+        {
+          "word": "was",
+          "start": 274.103,
+          "end": 274.304,
+          "score": 0.883
+        },
+        {
+          "word": "the",
+          "start": 274.404,
+          "end": 274.464,
+          "score": 0.955
+        },
+        {
+          "word": "fat",
+          "start": 274.524,
+          "end": 274.705,
+          "score": 0.772
+        },
+        {
+          "word": "cat",
+          "start": 274.765,
+          "end": 274.985,
+          "score": 0.855
+        },
+        {
+          "word": "sat",
+          "start": 275.005,
+          "end": 275.166,
+          "score": 0.9
+        },
+        {
+          "word": "with",
+          "start": 275.206,
+          "end": 275.286,
+          "score": 0.921
+        },
+        {
+          "word": "Matt.",
+          "start": 275.386,
+          "end": 275.667,
+          "score": 0.919
+        }
+      ]
+    },
+    {
+      "start": 275.707,
+      "end": 277.17,
+      "text": "In this case, we just had",
+      "words": [
+        {
+          "word": "In",
+          "start": 275.707,
+          "end": 275.767,
+          "score": 0.974
+        },
+        {
+          "word": "this",
+          "start": 275.827,
+          "end": 275.947,
+          "score": 0.879
+        },
+        {
+          "word": "case,",
+          "start": 276.048,
+          "end": 276.328,
+          "score": 0.941
+        },
+        {
+          "word": "we",
+          "start": 276.428,
+          "end": 276.549,
+          "score": 0.982
+        },
+        {
+          "word": "just",
+          "start": 276.589,
+          "end": 276.749,
+          "score": 0.865
+        },
+        {
+          "word": "had",
+          "start": 276.809,
+          "end": 277.17,
+          "score": 0.79
+        }
+      ]
+    },
+    {
+      "start": 277.314,
+      "end": 279.86,
+      "text": " on the PowerPoint, did the thin cat sit with Matt?",
+      "words": [
+        {
+          "word": "on",
+          "start": 277.314,
+          "end": 277.474,
+          "score": 0.871
+        },
+        {
+          "word": "the",
+          "start": 277.494,
+          "end": 277.575,
+          "score": 0.83
+        },
+        {
+          "word": "PowerPoint,",
+          "start": 277.615,
+          "end": 278.176,
+          "score": 0.895
+        },
+        {
+          "word": "did",
+          "start": 278.256,
+          "end": 278.376,
+          "score": 0.867
+        },
+        {
+          "word": "the",
+          "start": 278.417,
+          "end": 278.477,
+          "score": 0.945
+        },
+        {
+          "word": "thin",
+          "start": 278.557,
+          "end": 278.777,
+          "score": 0.948
+        },
+        {
+          "word": "cat",
+          "start": 278.837,
+          "end": 279.158,
+          "score": 0.905
+        },
+        {
+          "word": "sit",
+          "start": 279.218,
+          "end": 279.359,
+          "score": 0.937
+        },
+        {
+          "word": "with",
+          "start": 279.399,
+          "end": 279.519,
+          "score": 0.905
+        },
+        {
+          "word": "Matt?",
+          "start": 279.599,
+          "end": 279.86,
+          "score": 0.858
+        }
+      ]
+    },
+    {
+      "start": 279.96,
+      "end": 281.704,
+      "text": "No, the fat cat sat with Matt.",
+      "words": [
+        {
+          "word": "No,",
+          "start": 279.96,
+          "end": 280.16,
+          "score": 0.898
+        },
+        {
+          "word": "the",
+          "start": 280.361,
+          "end": 280.441,
+          "score": 0.97
+        },
+        {
+          "word": "fat",
+          "start": 280.501,
+          "end": 280.722,
+          "score": 0.904
+        },
+        {
+          "word": "cat",
+          "start": 280.802,
+          "end": 281.042,
+          "score": 0.963
+        },
+        {
+          "word": "sat",
+          "start": 281.103,
+          "end": 281.283,
+          "score": 0.907
+        },
+        {
+          "word": "with",
+          "start": 281.323,
+          "end": 281.443,
+          "score": 0.914
+        },
+        {
+          "word": "Matt.",
+          "start": 281.504,
+          "end": 281.704,
+          "score": 0.679
+        }
+      ]
+    },
+    {
+      "start": 282.666,
+      "end": 286.355,
+      "text": "So recordings, well, we did the 3D Emma at Lund University.",
+      "words": [
+        {
+          "word": "So",
+          "start": 282.666,
+          "end": 282.827,
+          "score": 0.932
+        },
+        {
+          "word": "recordings,",
+          "start": 282.907,
+          "end": 283.488,
+          "score": 0.954
+        },
+        {
+          "word": "well,",
+          "start": 283.608,
+          "end": 283.809,
+          "score": 0.99
+        },
+        {
+          "word": "we",
+          "start": 283.829,
+          "end": 283.929,
+          "score": 0.948
+        },
+        {
+          "word": "did",
+          "start": 283.949,
+          "end": 284.069,
+          "score": 0.867
+        },
+        {
+          "word": "the",
+          "start": 284.109,
+          "end": 284.19,
+          "score": 0.828
+        },
+        {
+          "word": "3D",
+          "start": 284.21,
+          "end": 284.651,
+          "score": 0.75
+        },
+        {
+          "word": "Emma",
+          "start": 284.791,
+          "end": 285.032,
+          "score": 0.953
+        },
+        {
+          "word": "at",
+          "start": 285.312,
+          "end": 285.392,
+          "score": 0.958
+        },
+        {
+          "word": "Lund",
+          "start": 285.432,
+          "end": 285.693,
+          "score": 0.747
+        },
+        {
+          "word": "University.",
+          "start": 285.773,
+          "end": 286.355,
+          "score": 0.902
+        }
+      ]
+    },
+    {
+      "start": 287.076,
+      "end": 291.206,
+      "text": "And we looked at the jaw sensor, which was glued to the lower incisor.",
+      "words": [
+        {
+          "word": "And",
+          "start": 287.076,
+          "end": 287.197,
+          "score": 0.947
+        },
+        {
+          "word": "we",
+          "start": 287.257,
+          "end": 287.357,
+          "score": 0.734
+        },
+        {
+          "word": "looked",
+          "start": 287.377,
+          "end": 287.577,
+          "score": 0.902
+        },
+        {
+          "word": "at",
+          "start": 287.638,
+          "end": 287.678,
+          "score": 0.73
+        },
+        {
+          "word": "the",
+          "start": 287.718,
+          "end": 287.818,
+          "score": 0.801
+        },
+        {
+          "word": "jaw",
+          "start": 287.878,
+          "end": 288.159,
+          "score": 0.909
+        },
+        {
+          "word": "sensor,",
+          "start": 288.279,
+          "end": 288.64,
+          "score": 0.961
+        },
+        {
+          "word": "which",
+          "start": 289.141,
+          "end": 289.281,
+          "score": 0.971
+        },
+        {
+          "word": "was",
+          "start": 289.321,
+          "end": 289.462,
+          "score": 0.872
+        },
+        {
+          "word": "glued",
+          "start": 289.682,
+          "end": 289.903,
+          "score": 0.726
+        },
+        {
+          "word": "to",
+          "start": 289.963,
+          "end": 290.063,
+          "score": 0.87
+        },
+        {
+          "word": "the",
+          "start": 290.103,
+          "end": 290.183,
+          "score": 0.912
+        },
+        {
+          "word": "lower",
+          "start": 290.223,
+          "end": 290.504,
+          "score": 0.771
+        },
+        {
+          "word": "incisor.",
+          "start": 290.664,
+          "end": 291.206,
+          "score": 0.951
+        }
+      ]
+    },
+    {
+      "start": 291.727,
+      "end": 296.658,
+      "text": "And we also have tongue and lip sensors we don't report on here.",
+      "words": [
+        {
+          "word": "And",
+          "start": 291.727,
+          "end": 292.99,
+          "score": 0.865
+        },
+        {
+          "word": "we",
+          "start": 293.03,
+          "end": 293.731,
+          "score": 0.898
+        },
+        {
+          "word": "also",
+          "start": 293.771,
+          "end": 293.972,
+          "score": 0.918
+        },
+        {
+          "word": "have",
+          "start": 294.012,
+          "end": 294.132,
+          "score": 0.861
+        },
+        {
+          "word": "tongue",
+          "start": 294.192,
+          "end": 294.393,
+          "score": 0.855
+        },
+        {
+          "word": "and",
+          "start": 294.433,
+          "end": 294.493,
+          "score": 0.848
+        },
+        {
+          "word": "lip",
+          "start": 294.533,
+          "end": 294.694,
+          "score": 0.821
+        },
+        {
+          "word": "sensors",
+          "start": 294.714,
+          "end": 295.175,
+          "score": 0.915
+        },
+        {
+          "word": "we",
+          "start": 295.235,
+          "end": 295.315,
+          "score": 0.983
+        },
+        {
+          "word": "don't",
+          "start": 295.355,
+          "end": 295.515,
+          "score": 0.749
+        },
+        {
+          "word": "report",
+          "start": 295.556,
+          "end": 295.916,
+          "score": 0.764
+        },
+        {
+          "word": "on",
+          "start": 295.976,
+          "end": 296.057,
+          "score": 0.86
+        },
+        {
+          "word": "here.",
+          "start": 296.137,
+          "end": 296.658,
+          "score": 0.811
+        }
+      ]
+    },
+    {
+      "start": 296.866,
+      "end": 299.011,
+      "text": " We had reference sensors, sampling rate.",
+      "words": [
+        {
+          "word": "We",
+          "start": 296.866,
+          "end": 296.946,
+          "score": 0.18
+        },
+        {
+          "word": "had",
+          "start": 296.966,
+          "end": 297.066,
+          "score": 0.625
+        },
+        {
+          "word": "reference",
+          "start": 297.127,
+          "end": 297.528,
+          "score": 0.832
+        },
+        {
+          "word": "sensors,",
+          "start": 297.548,
+          "end": 298.069,
+          "score": 0.905
+        },
+        {
+          "word": "sampling",
+          "start": 298.169,
+          "end": 298.61,
+          "score": 0.969
+        },
+        {
+          "word": "rate.",
+          "start": 298.65,
+          "end": 299.011,
+          "score": 0.91
+        }
+      ]
+    },
+    {
+      "start": 299.712,
+      "end": 310.557,
+      "text": "Post-processing, the articulatory data were rotated to the occlusal plane and corrected for head movement during the reference, using the reference sensors after low-pass filtering at 20 hertz.",
+      "words": [
+        {
+          "word": "Post-processing,",
+          "start": 299.712,
+          "end": 300.775,
+          "score": 0.904
+        },
+        {
+          "word": "the",
+          "start": 300.815,
+          "end": 300.895,
+          "score": 0.863
+        },
+        {
+          "word": "articulatory",
+          "start": 300.955,
+          "end": 301.657,
+          "score": 0.884
+        },
+        {
+          "word": "data",
+          "start": 301.697,
+          "end": 301.978,
+          "score": 0.918
+        },
+        {
+          "word": "were",
+          "start": 302.018,
+          "end": 302.158,
+          "score": 0.826
+        },
+        {
+          "word": "rotated",
+          "start": 302.198,
+          "end": 302.719,
+          "score": 0.79
+        },
+        {
+          "word": "to",
+          "start": 302.82,
+          "end": 302.96,
+          "score": 0.991
+        },
+        {
+          "word": "the",
+          "start": 303.02,
+          "end": 303.1,
+          "score": 0.925
+        },
+        {
+          "word": "occlusal",
+          "start": 303.18,
+          "end": 303.722,
+          "score": 0.86
+        },
+        {
+          "word": "plane",
+          "start": 303.762,
+          "end": 304.123,
+          "score": 0.925
+        },
+        {
+          "word": "and",
+          "start": 304.303,
+          "end": 304.383,
+          "score": 0.741
+        },
+        {
+          "word": "corrected",
+          "start": 304.423,
+          "end": 304.824,
+          "score": 0.911
+        },
+        {
+          "word": "for",
+          "start": 304.904,
+          "end": 305.025,
+          "score": 0.995
+        },
+        {
+          "word": "head",
+          "start": 305.085,
+          "end": 305.265,
+          "score": 0.865
+        },
+        {
+          "word": "movement",
+          "start": 305.345,
+          "end": 305.726,
+          "score": 0.876
+        },
+        {
+          "word": "during",
+          "start": 305.786,
+          "end": 306.047,
+          "score": 0.73
+        },
+        {
+          "word": "the",
+          "start": 306.087,
+          "end": 306.147,
+          "score": 0.997
+        },
+        {
+          "word": "reference,",
+          "start": 306.207,
+          "end": 306.568,
+          "score": 0.907
+        },
+        {
+          "word": "using",
+          "start": 307.129,
+          "end": 307.35,
+          "score": 0.986
+        },
+        {
+          "word": "the",
+          "start": 307.39,
+          "end": 307.45,
+          "score": 0.993
+        },
+        {
+          "word": "reference",
+          "start": 307.47,
+          "end": 307.851,
+          "score": 0.83
+        },
+        {
+          "word": "sensors",
+          "start": 307.871,
+          "end": 308.452,
+          "score": 0.866
+        },
+        {
+          "word": "after",
+          "start": 308.793,
+          "end": 308.974,
+          "score": 0.818
+        },
+        {
+          "word": "low-pass",
+          "start": 309.034,
+          "end": 309.435,
+          "score": 0.794
+        },
+        {
+          "word": "filtering",
+          "start": 309.455,
+          "end": 309.836,
+          "score": 0.884
+        },
+        {
+          "word": "at",
+          "start": 309.876,
+          "end": 309.936,
+          "score": 0.851
+        },
+        {
+          "word": "20",
+          "start": 309.956,
+          "end": 310.196,
+          "score": 0.66
+        },
+        {
+          "word": "hertz.",
+          "start": 310.256,
+          "end": 310.557,
+          "score": 0.851
+        }
+      ]
+    },
+    {
+      "start": 311.7,
+      "end": 316.21,
+      "text": "And jaw lowering pre-syllable, the lowest vertical position of the...",
+      "words": [
+        {
+          "word": "And",
+          "start": 311.7,
+          "end": 311.78,
+          "score": 0.673
+        },
+        {
+          "word": "jaw",
+          "start": 311.84,
+          "end": 312.081,
+          "score": 0.633
+        },
+        {
+          "word": "lowering",
+          "start": 312.141,
+          "end": 312.441,
+          "score": 0.834
+        },
+        {
+          "word": "pre-syllable,",
+          "start": 312.482,
+          "end": 313.163,
+          "score": 0.868
+        },
+        {
+          "word": "the",
+          "start": 313.664,
+          "end": 313.744,
+          "score": 0.972
+        },
+        {
+          "word": "lowest",
+          "start": 313.785,
+          "end": 314.085,
+          "score": 0.723
+        },
+        {
+          "word": "vertical",
+          "start": 314.125,
+          "end": 314.466,
+          "score": 0.953
+        },
+        {
+          "word": "position",
+          "start": 314.526,
+          "end": 314.987,
+          "score": 0.905
+        },
+        {
+          "word": "of",
+          "start": 315.228,
+          "end": 315.308,
+          "score": 0.941
+        },
+        {
+          "word": "the...",
+          "start": 315.428,
+          "end": 316.21,
+          "score": 0.873
+        }
+      ]
+    },
+    {
+      "start": 316.354,
+      "end": 326.471,
+      "text": " sensor on the lower incisor with respect to the bite plane was measured to assess how much the jaw lowered in each syllable in the utterance.",
+      "words": [
+        {
+          "word": "sensor",
+          "start": 316.354,
+          "end": 316.855,
+          "score": 0.709
+        },
+        {
+          "word": "on",
+          "start": 317.155,
+          "end": 317.296,
+          "score": 0.876
+        },
+        {
+          "word": "the",
+          "start": 317.336,
+          "end": 317.576,
+          "score": 0.96
+        },
+        {
+          "word": "lower",
+          "start": 318.518,
+          "end": 318.778,
+          "score": 0.851
+        },
+        {
+          "word": "incisor",
+          "start": 318.838,
+          "end": 319.339,
+          "score": 0.944
+        },
+        {
+          "word": "with",
+          "start": 319.419,
+          "end": 319.88,
+          "score": 0.793
+        },
+        {
+          "word": "respect",
+          "start": 319.96,
+          "end": 320.301,
+          "score": 0.916
+        },
+        {
+          "word": "to",
+          "start": 320.321,
+          "end": 320.401,
+          "score": 0.754
+        },
+        {
+          "word": "the",
+          "start": 320.441,
+          "end": 320.501,
+          "score": 0.998
+        },
+        {
+          "word": "bite",
+          "start": 320.541,
+          "end": 320.761,
+          "score": 0.875
+        },
+        {
+          "word": "plane",
+          "start": 320.781,
+          "end": 321.022,
+          "score": 0.801
+        },
+        {
+          "word": "was",
+          "start": 321.082,
+          "end": 321.202,
+          "score": 0.86
+        },
+        {
+          "word": "measured",
+          "start": 321.322,
+          "end": 321.663,
+          "score": 0.786
+        },
+        {
+          "word": "to",
+          "start": 321.723,
+          "end": 321.823,
+          "score": 0.596
+        },
+        {
+          "word": "assess",
+          "start": 321.863,
+          "end": 322.144,
+          "score": 0.913
+        },
+        {
+          "word": "how",
+          "start": 322.204,
+          "end": 322.284,
+          "score": 0.936
+        },
+        {
+          "word": "much",
+          "start": 322.344,
+          "end": 322.484,
+          "score": 0.888
+        },
+        {
+          "word": "the",
+          "start": 322.524,
+          "end": 322.665,
+          "score": 0.654
+        },
+        {
+          "word": "jaw",
+          "start": 322.705,
+          "end": 322.885,
+          "score": 0.892
+        },
+        {
+          "word": "lowered",
+          "start": 322.945,
+          "end": 323.246,
+          "score": 0.742
+        },
+        {
+          "word": "in",
+          "start": 323.987,
+          "end": 324.047,
+          "score": 0.984
+        },
+        {
+          "word": "each",
+          "start": 324.167,
+          "end": 324.327,
+          "score": 0.966
+        },
+        {
+          "word": "syllable",
+          "start": 324.367,
+          "end": 324.808,
+          "score": 0.876
+        },
+        {
+          "word": "in",
+          "start": 325.089,
+          "end": 325.149,
+          "score": 0.992
+        },
+        {
+          "word": "the",
+          "start": 325.189,
+          "end": 325.249,
+          "score": 0.662
+        },
+        {
+          "word": "utterance.",
+          "start": 325.329,
+          "end": 326.471,
+          "score": 0.972
+        }
+      ]
+    },
+    {
+      "start": 326.491,
+      "end": 335.506,
+      "text": "And then we also had an accelerometer strapped around the neck in order to record glottal vibrations for another study.",
+      "words": [
+        {
+          "word": "And",
+          "start": 326.491,
+          "end": 326.571,
+          "score": 0.919
+        },
+        {
+          "word": "then",
+          "start": 326.631,
+          "end": 326.872,
+          "score": 0.921
+        },
+        {
+          "word": "we",
+          "start": 326.932,
+          "end": 327.252,
+          "score": 0.846
+        },
+        {
+          "word": "also",
+          "start": 327.292,
+          "end": 327.493,
+          "score": 0.917
+        },
+        {
+          "word": "had",
+          "start": 327.513,
+          "end": 327.633,
+          "score": 0.861
+        },
+        {
+          "word": "an",
+          "start": 327.693,
+          "end": 327.733,
+          "score": 0.98
+        },
+        {
+          "word": "accelerometer",
+          "start": 327.953,
+          "end": 328.635,
+          "score": 0.717
+        },
+        {
+          "word": "strapped",
+          "start": 328.675,
+          "end": 330.458,
+          "score": 0.842
+        },
+        {
+          "word": "around",
+          "start": 330.518,
+          "end": 330.738,
+          "score": 0.833
+        },
+        {
+          "word": "the",
+          "start": 330.778,
+          "end": 330.858,
+          "score": 0.952
+        },
+        {
+          "word": "neck",
+          "start": 330.898,
+          "end": 331.099,
+          "score": 0.8
+        },
+        {
+          "word": "in",
+          "start": 331.159,
+          "end": 331.219,
+          "score": 0.994
+        },
+        {
+          "word": "order",
+          "start": 331.259,
+          "end": 331.519,
+          "score": 0.8
+        },
+        {
+          "word": "to",
+          "start": 331.559,
+          "end": 331.7,
+          "score": 0.77
+        },
+        {
+          "word": "record",
+          "start": 331.74,
+          "end": 332.241,
+          "score": 0.913
+        },
+        {
+          "word": "glottal",
+          "start": 333.042,
+          "end": 333.282,
+          "score": 0.587
+        },
+        {
+          "word": "vibrations",
+          "start": 333.382,
+          "end": 333.983,
+          "score": 0.878
+        },
+        {
+          "word": "for",
+          "start": 334.204,
+          "end": 334.404,
+          "score": 0.878
+        },
+        {
+          "word": "another",
+          "start": 334.464,
+          "end": 334.965,
+          "score": 0.748
+        },
+        {
+          "word": "study.",
+          "start": 335.025,
+          "end": 335.506,
+          "score": 0.945
+        }
+      ]
+    },
+    {
+      "start": 335.842,
+      "end": 337.926,
+      "text": " here used for alignment of the signals.",
+      "words": [
+        {
+          "word": "here",
+          "start": 335.842,
+          "end": 336.042,
+          "score": 0.726
+        },
+        {
+          "word": "used",
+          "start": 336.223,
+          "end": 336.403,
+          "score": 0.76
+        },
+        {
+          "word": "for",
+          "start": 336.483,
+          "end": 336.583,
+          "score": 0.931
+        },
+        {
+          "word": "alignment",
+          "start": 336.624,
+          "end": 337.205,
+          "score": 0.715
+        },
+        {
+          "word": "of",
+          "start": 337.285,
+          "end": 337.345,
+          "score": 0.995
+        },
+        {
+          "word": "the",
+          "start": 337.385,
+          "end": 337.465,
+          "score": 0.825
+        },
+        {
+          "word": "signals.",
+          "start": 337.525,
+          "end": 337.926,
+          "score": 0.975
+        }
+      ]
+    },
+    {
+      "start": 338.908,
+      "end": 343.677,
+      "text": "The data analysis, the multimodal recordings yielded five primary data streams.",
+      "words": [
+        {
+          "word": "The",
+          "start": 338.908,
+          "end": 339.008,
+          "score": 0.967
+        },
+        {
+          "word": "data",
+          "start": 339.048,
+          "end": 339.329,
+          "score": 0.978
+        },
+        {
+          "word": "analysis,",
+          "start": 339.389,
+          "end": 339.95,
+          "score": 0.951
+        },
+        {
+          "word": "the",
+          "start": 340.07,
+          "end": 340.17,
+          "score": 0.919
+        },
+        {
+          "word": "multimodal",
+          "start": 340.21,
+          "end": 340.812,
+          "score": 0.919
+        },
+        {
+          "word": "recordings",
+          "start": 340.892,
+          "end": 341.393,
+          "score": 0.848
+        },
+        {
+          "word": "yielded",
+          "start": 341.473,
+          "end": 341.814,
+          "score": 0.671
+        },
+        {
+          "word": "five",
+          "start": 341.854,
+          "end": 342.294,
+          "score": 0.956
+        },
+        {
+          "word": "primary",
+          "start": 342.435,
+          "end": 342.876,
+          "score": 0.799
+        },
+        {
+          "word": "data",
+          "start": 342.936,
+          "end": 343.196,
+          "score": 0.982
+        },
+        {
+          "word": "streams.",
+          "start": 343.216,
+          "end": 343.677,
+          "score": 0.927
+        }
+      ]
+    },
+    {
+      "start": 344.238,
+      "end": 352.434,
+      "text": "Audio recordings, EMA recordings, textual prompts, accelerometer recordings, and MARIS motion capture data.",
+      "words": [
+        {
+          "word": "Audio",
+          "start": 344.238,
+          "end": 344.519,
+          "score": 0.954
+        },
+        {
+          "word": "recordings,",
+          "start": 344.559,
+          "end": 345.14,
+          "score": 0.928
+        },
+        {
+          "word": "EMA",
+          "start": 345.721,
+          "end": 345.921,
+          "score": 0.908
+        },
+        {
+          "word": "recordings,",
+          "start": 345.982,
+          "end": 346.643,
+          "score": 0.818
+        },
+        {
+          "word": "textual",
+          "start": 347.144,
+          "end": 347.585,
+          "score": 0.93
+        },
+        {
+          "word": "prompts,",
+          "start": 347.645,
+          "end": 348.086,
+          "score": 0.867
+        },
+        {
+          "word": "accelerometer",
+          "start": 348.526,
+          "end": 349.328,
+          "score": 0.892
+        },
+        {
+          "word": "recordings,",
+          "start": 349.408,
+          "end": 349.889,
+          "score": 0.941
+        },
+        {
+          "word": "and",
+          "start": 350.11,
+          "end": 350.21,
+          "score": 0.974
+        },
+        {
+          "word": "MARIS",
+          "start": 350.43,
+          "end": 350.811,
+          "score": 0.859
+        },
+        {
+          "word": "motion",
+          "start": 350.971,
+          "end": 351.352,
+          "score": 0.959
+        },
+        {
+          "word": "capture",
+          "start": 351.653,
+          "end": 352.033,
+          "score": 0.852
+        },
+        {
+          "word": "data.",
+          "start": 352.053,
+          "end": 352.434,
+          "score": 0.832
+        }
+      ]
+    },
+    {
+      "start": 353.154,
+      "end": 364.443,
+      "text": " And these were all processed to test the three hypotheses concerning the relationship between prosodic focus and jaw movement, as well as how well Emma and Maris measurements compared.",
+      "words": [
+        {
+          "word": "And",
+          "start": 353.154,
+          "end": 353.294,
+          "score": 0.74
+        },
+        {
+          "word": "these",
+          "start": 353.334,
+          "end": 353.515,
+          "score": 0.823
+        },
+        {
+          "word": "were",
+          "start": 353.595,
+          "end": 353.756,
+          "score": 0.677
+        },
+        {
+          "word": "all",
+          "start": 353.916,
+          "end": 354.036,
+          "score": 0.83
+        },
+        {
+          "word": "processed",
+          "start": 354.116,
+          "end": 354.658,
+          "score": 0.725
+        },
+        {
+          "word": "to",
+          "start": 354.718,
+          "end": 354.818,
+          "score": 0.944
+        },
+        {
+          "word": "test",
+          "start": 354.878,
+          "end": 355.119,
+          "score": 0.912
+        },
+        {
+          "word": "the",
+          "start": 355.199,
+          "end": 355.279,
+          "score": 0.77
+        },
+        {
+          "word": "three",
+          "start": 355.319,
+          "end": 355.54,
+          "score": 0.883
+        },
+        {
+          "word": "hypotheses",
+          "start": 355.6,
+          "end": 356.482,
+          "score": 0.878
+        },
+        {
+          "word": "concerning",
+          "start": 356.583,
+          "end": 357.024,
+          "score": 0.935
+        },
+        {
+          "word": "the",
+          "start": 357.064,
+          "end": 357.124,
+          "score": 0.992
+        },
+        {
+          "word": "relationship",
+          "start": 357.164,
+          "end": 357.826,
+          "score": 0.892
+        },
+        {
+          "word": "between",
+          "start": 357.886,
+          "end": 358.187,
+          "score": 0.902
+        },
+        {
+          "word": "prosodic",
+          "start": 358.267,
+          "end": 358.708,
+          "score": 0.851
+        },
+        {
+          "word": "focus",
+          "start": 358.748,
+          "end": 359.129,
+          "score": 0.823
+        },
+        {
+          "word": "and",
+          "start": 359.249,
+          "end": 359.31,
+          "score": 0.986
+        },
+        {
+          "word": "jaw",
+          "start": 359.35,
+          "end": 359.57,
+          "score": 0.694
+        },
+        {
+          "word": "movement,",
+          "start": 359.61,
+          "end": 359.971,
+          "score": 0.691
+        },
+        {
+          "word": "as",
+          "start": 360.693,
+          "end": 360.753,
+          "score": 0.985
+        },
+        {
+          "word": "well",
+          "start": 360.813,
+          "end": 361.034,
+          "score": 0.974
+        },
+        {
+          "word": "as",
+          "start": 361.114,
+          "end": 361.214,
+          "score": 0.87
+        },
+        {
+          "word": "how",
+          "start": 361.275,
+          "end": 361.896,
+          "score": 0.944
+        },
+        {
+          "word": "well",
+          "start": 361.976,
+          "end": 362.257,
+          "score": 0.929
+        },
+        {
+          "word": "Emma",
+          "start": 362.437,
+          "end": 362.658,
+          "score": 0.985
+        },
+        {
+          "word": "and",
+          "start": 362.798,
+          "end": 362.879,
+          "score": 0.885
+        },
+        {
+          "word": "Maris",
+          "start": 362.899,
+          "end": 363.28,
+          "score": 0.834
+        },
+        {
+          "word": "measurements",
+          "start": 363.36,
+          "end": 363.861,
+          "score": 0.9
+        },
+        {
+          "word": "compared.",
+          "start": 363.981,
+          "end": 364.443,
+          "score": 0.951
+        }
+      ]
+    },
+    {
+      "start": 365.646,
+      "end": 370.578,
+      "text": "So evaluation of the hypotheses one and two about jaw lowering and focus.",
+      "words": [
+        {
+          "word": "So",
+          "start": 365.646,
+          "end": 365.786,
+          "score": 0.988
+        },
+        {
+          "word": "evaluation",
+          "start": 365.826,
+          "end": 366.809,
+          "score": 0.857
+        },
+        {
+          "word": "of",
+          "start": 367.089,
+          "end": 367.169,
+          "score": 0.976
+        },
+        {
+          "word": "the",
+          "start": 367.21,
+          "end": 367.31,
+          "score": 0.763
+        },
+        {
+          "word": "hypotheses",
+          "start": 367.39,
+          "end": 368.092,
+          "score": 0.875
+        },
+        {
+          "word": "one",
+          "start": 368.212,
+          "end": 368.292,
+          "score": 0.829
+        },
+        {
+          "word": "and",
+          "start": 368.332,
+          "end": 368.413,
+          "score": 0.913
+        },
+        {
+          "word": "two",
+          "start": 368.453,
+          "end": 368.593,
+          "score": 0.996
+        },
+        {
+          "word": "about",
+          "start": 368.653,
+          "end": 368.854,
+          "score": 0.843
+        },
+        {
+          "word": "jaw",
+          "start": 368.914,
+          "end": 369.455,
+          "score": 0.711
+        },
+        {
+          "word": "lowering",
+          "start": 369.596,
+          "end": 369.896,
+          "score": 0.839
+        },
+        {
+          "word": "and",
+          "start": 369.956,
+          "end": 370.037,
+          "score": 0.961
+        },
+        {
+          "word": "focus.",
+          "start": 370.077,
+          "end": 370.578,
+          "score": 0.913
+        }
+      ]
+    },
+    {
+      "start": 371.106,
+      "end": 380.928,
+      "text": " The procedure was to look at the maximum jaw opening per target word and then take those values and subject them to statistical analysis.",
+      "words": [
+        {
+          "word": "The",
+          "start": 371.106,
+          "end": 371.226,
+          "score": 0.881
+        },
+        {
+          "word": "procedure",
+          "start": 371.266,
+          "end": 371.828,
+          "score": 0.966
+        },
+        {
+          "word": "was",
+          "start": 371.888,
+          "end": 372.148,
+          "score": 0.783
+        },
+        {
+          "word": "to",
+          "start": 372.168,
+          "end": 372.389,
+          "score": 0.812
+        },
+        {
+          "word": "look",
+          "start": 372.429,
+          "end": 372.589,
+          "score": 0.993
+        },
+        {
+          "word": "at",
+          "start": 372.629,
+          "end": 372.669,
+          "score": 1.0
+        },
+        {
+          "word": "the",
+          "start": 372.69,
+          "end": 372.77,
+          "score": 0.828
+        },
+        {
+          "word": "maximum",
+          "start": 372.85,
+          "end": 373.411,
+          "score": 0.942
+        },
+        {
+          "word": "jaw",
+          "start": 373.471,
+          "end": 373.712,
+          "score": 0.968
+        },
+        {
+          "word": "opening",
+          "start": 373.852,
+          "end": 374.213,
+          "score": 0.96
+        },
+        {
+          "word": "per",
+          "start": 374.373,
+          "end": 374.694,
+          "score": 0.644
+        },
+        {
+          "word": "target",
+          "start": 374.834,
+          "end": 375.235,
+          "score": 0.899
+        },
+        {
+          "word": "word",
+          "start": 375.275,
+          "end": 375.536,
+          "score": 0.916
+        },
+        {
+          "word": "and",
+          "start": 376.217,
+          "end": 376.297,
+          "score": 0.944
+        },
+        {
+          "word": "then",
+          "start": 376.338,
+          "end": 376.478,
+          "score": 0.993
+        },
+        {
+          "word": "take",
+          "start": 376.558,
+          "end": 376.759,
+          "score": 0.935
+        },
+        {
+          "word": "those",
+          "start": 376.879,
+          "end": 377.139,
+          "score": 0.736
+        },
+        {
+          "word": "values",
+          "start": 377.38,
+          "end": 377.861,
+          "score": 0.901
+        },
+        {
+          "word": "and",
+          "start": 378.442,
+          "end": 378.522,
+          "score": 0.985
+        },
+        {
+          "word": "subject",
+          "start": 378.623,
+          "end": 378.983,
+          "score": 0.943
+        },
+        {
+          "word": "them",
+          "start": 379.024,
+          "end": 379.164,
+          "score": 0.847
+        },
+        {
+          "word": "to",
+          "start": 379.224,
+          "end": 379.404,
+          "score": 0.894
+        },
+        {
+          "word": "statistical",
+          "start": 379.444,
+          "end": 380.226,
+          "score": 0.778
+        },
+        {
+          "word": "analysis.",
+          "start": 380.367,
+          "end": 380.928,
+          "score": 0.878
+        }
+      ]
+    },
+    {
+      "start": 381.83,
+      "end": 390.088,
+      "text": "We used the Montreal forced aligner, the English version, and then this produced the text grids.",
+      "words": [
+        {
+          "word": "We",
+          "start": 381.83,
+          "end": 381.95,
+          "score": 0.874
+        },
+        {
+          "word": "used",
+          "start": 382.11,
+          "end": 382.271,
+          "score": 0.838
+        },
+        {
+          "word": "the",
+          "start": 382.331,
+          "end": 382.411,
+          "score": 0.938
+        },
+        {
+          "word": "Montreal",
+          "start": 382.451,
+          "end": 382.952,
+          "score": 0.924
+        },
+        {
+          "word": "forced",
+          "start": 383.012,
+          "end": 383.313,
+          "score": 0.81
+        },
+        {
+          "word": "aligner,",
+          "start": 383.393,
+          "end": 383.854,
+          "score": 0.843
+        },
+        {
+          "word": "the",
+          "start": 383.874,
+          "end": 384.776,
+          "score": 0.94
+        },
+        {
+          "word": "English",
+          "start": 384.877,
+          "end": 385.157,
+          "score": 0.879
+        },
+        {
+          "word": "version,",
+          "start": 385.217,
+          "end": 385.638,
+          "score": 0.926
+        },
+        {
+          "word": "and",
+          "start": 385.999,
+          "end": 386.079,
+          "score": 0.693
+        },
+        {
+          "word": "then",
+          "start": 386.139,
+          "end": 386.32,
+          "score": 0.852
+        },
+        {
+          "word": "this",
+          "start": 386.4,
+          "end": 386.56,
+          "score": 0.915
+        },
+        {
+          "word": "produced",
+          "start": 386.64,
+          "end": 387.041,
+          "score": 0.933
+        },
+        {
+          "word": "the",
+          "start": 387.121,
+          "end": 387.282,
+          "score": 0.901
+        },
+        {
+          "word": "text",
+          "start": 387.382,
+          "end": 387.963,
+          "score": 0.853
+        },
+        {
+          "word": "grids.",
+          "start": 388.023,
+          "end": 390.088,
+          "score": 0.962
+        }
+      ]
+    }
+  ]
+}

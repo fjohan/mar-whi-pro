@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Donna Talk 1 · Jaw movement and prominence</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="viewer.js"></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <p class="recording">Donna Talk 1 <span id="coverage"></span></p>
+      <h1>Jaw movement and prominence</h1>
+      <p>Explore how the jaw trace lines up with word-level prominence predictions.</p>
+    </header>
+
+    <section class="summary" aria-label="Overall word-level correlation">
+      <div><span>Paired words</span><strong id="paired">—</strong></div>
+      <div><span>Pearson <i>r</i></span><strong id="overall-r">—</strong></div>
+      <div><span>Spearman <i>ρ</i></span><strong id="overall-rho">—</strong></div>
+      <p>Correlations compare predicted prominence with jaw excursion, the 95th minus 5th percentile of jaw samples within each word. The Swedish-trained checkpoint is used here on American English.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="inspector">
+      <div class="section-head">
+        <h2 id="inspector">Phrase inspector</h2>
+        <div class="navigation">
+          <button type="button" id="prev">Previous</button>
+          <label class="sr-only" for="phrase">Choose a phrase</label>
+          <select id="phrase"></select>
+          <button type="button" id="next">Next</button>
+        </div>
+      </div>
+      <div class="phrase-head">
+        <div>
+          <p id="phrase-time" class="time"></p>
+          <h3 id="transcript"></h3>
+        </div>
+        <audio id="audio" controls preload="metadata" aria-label="Play phrase audio"></audio>
+      </div>
+      <p class="error" id="error" role="status" hidden></p>
+      <div id="chart-wrap" class="chart-wrap">
+        <canvas id="timeline" aria-label="Synchronized waveform, word boundaries, jaw trace and prominence on the recording time axis. The table below lists word intervals and values."></canvas>
+      </div>
+      <div class="caption"><span>Click the timeline to seek or a word to inspect its interval.</span><span id="phrase-stat"></span></div>
+
+      <details open>
+        <summary>Word measurements</summary>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Word</th><th scope="col">Start (s)</th><th scope="col">End (s)</th><th scope="col">Prominence</th><th scope="col">Jaw excursion (counts)</th><th scope="col">Jaw mean (counts)</th></tr>
+            </thead>
+            <tbody id="words"></tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+    <section class="panel relationship" aria-labelledby="relation">
+      <div class="section-head">
+        <h2 id="relation">Word-level relationship</h2>
+        <p><span class="dot"></span>Selected phrase</p>
+      </div>
+      <canvas id="scatter" aria-label="Scatter plot of word-level jaw excursion versus predicted prominence"></canvas>
+    </section>
+  </main>
+</body>
+</html>
